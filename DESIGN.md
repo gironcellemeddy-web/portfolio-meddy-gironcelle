@@ -44,7 +44,7 @@ Règles :
 
 Deux polices, servies depuis le site (`next/font`, aucun appel externe).
 
-- **Kanit** : titres, navigation, boutons. Graisses 500 et 800.
+- **Kanit** : titres, navigation, boutons. Graisses 500 et 900.
 - **Geist** : texte courant, légendes, surtitres. Graisses 400 et 500.
 
 Exception unique : la police pixel « Press Start 2P » reste réservée à

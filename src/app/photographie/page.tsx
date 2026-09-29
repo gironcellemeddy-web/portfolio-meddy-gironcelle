@@ -35,7 +35,7 @@ export default function PhotographiePage() {
         </Link>
         <div className="flex items-center gap-3">
           <ThemeToggle />
-          <Link href="/" className="font-display text-base font-bold tracking-tight">
+          <Link href="/" className="font-display text-base font-medium tracking-tight">
             Meddy<span className="text-ember-text">.</span>
           </Link>
         </div>
@@ -47,7 +47,7 @@ export default function PhotographiePage() {
           <p className="eyebrow mb-4">Hors des sentiers du marketing</p>
         </Reveal>
         <Reveal delay={60}>
-          <h1 className="font-display text-5xl font-bold leading-[0.95] tracking-tight sm:text-7xl">
+          <h1 className="font-display text-5xl font-black leading-[0.95] tracking-tight sm:text-7xl">
             Photographie
           </h1>
         </Reveal>

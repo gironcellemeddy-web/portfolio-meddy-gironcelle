@@ -59,7 +59,7 @@ export default async function ProjectPage({ params }: Params) {
         </Link>
         <div className="flex items-center gap-3">
           <ThemeToggle />
-          <span className="font-display text-lg font-black tracking-tight">MG</span>
+          <span className="font-display text-lg font-medium tracking-tight">MG</span>
         </div>
       </header>
 

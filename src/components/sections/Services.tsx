@@ -63,7 +63,7 @@ export function Services() {
                   {s.name}
                 </h3>
                 <p
-                  className="mt-2 max-w-2xl font-light leading-relaxed opacity-60 t-body-l"
+                  className="mt-2 max-w-2xl font-normal leading-relaxed opacity-60 t-body-l"
                 >
                   {s.desc}
                 </p>

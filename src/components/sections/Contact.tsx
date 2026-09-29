@@ -9,7 +9,7 @@ export function Contact() {
         <div className="on-ink r-ui relative overflow-hidden bg-ink px-6 py-16 text-paper sm:px-14 sm:py-24">
 
           <p className="eyebrow mb-5 text-paper/60">/ 05 — Contact</p>
-          <h2 className="font-display max-w-2xl text-4xl font-bold leading-[1.02] tracking-tight sm:text-6xl">
+          <h2 className="font-display max-w-2xl text-4xl font-black leading-[1.02] tracking-tight sm:text-6xl">
             Un projet, un poste, une collaboration ?
           </h2>
           <p className="mt-5 max-w-md text-paper/70">

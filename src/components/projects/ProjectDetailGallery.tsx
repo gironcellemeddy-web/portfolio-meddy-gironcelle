@@ -61,7 +61,7 @@ export function ProjectDetailGallery({
               className="h-auto w-full duration-500"
             />
             {images.length > 1 && (
-              <span className="absolute bottom-2 left-2 rounded-ui bg-black/50 px-2 py-0.5 text-[11px] font-semibold text-white backdrop-blur">
+              <span className="absolute bottom-2 left-2 rounded-ui bg-black/50 px-2 py-0.5 text-[11px] font-medium text-white backdrop-blur">
                 {i + 1} / {images.length}
               </span>
             )}

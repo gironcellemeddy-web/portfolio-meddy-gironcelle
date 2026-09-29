@@ -22,7 +22,7 @@ export function SiteFooter() {
     <footer className="mx-auto w-full max-w-6xl border-t border-line px-5 pb-8 pt-8">
       <div className="flex flex-col items-center justify-between gap-6 sm:flex-row sm:items-start">
         <div>
-          <p className="font-display text-lg font-bold tracking-tight">
+          <p className="font-display text-lg font-medium tracking-tight">
             Meddy<span className="text-ember-text">.</span>
           </p>
           <p className="mt-1 text-xs uppercase tracking-wider text-muted-2">

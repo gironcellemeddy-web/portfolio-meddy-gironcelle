@@ -30,7 +30,7 @@ export function LegalPage({
           </Link>
           <div className="flex items-center gap-3">
             <ThemeToggle />
-            <span className="font-display text-base font-bold tracking-tight">
+            <span className="font-display text-base font-medium tracking-tight">
               Meddy<span className="text-ember-text">.</span>
             </span>
           </div>

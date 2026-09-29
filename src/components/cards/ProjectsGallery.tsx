@@ -32,13 +32,13 @@ export function ProjectsGallery() {
                 {/* Voile qui apparaît au survol */}
                 <div className="absolute inset-0 bg-ink/45 opacity-0 transition-opacity duration-200 group-hover/card:opacity-100" />
                 {p.images.length > 1 && (
-                  <span className="absolute right-3 top-3 flex items-center gap-1 rounded-ui glass px-3 py-1 text-[11px] font-semibold">
+                  <span className="absolute right-3 top-3 flex items-center gap-1 rounded-ui glass px-3 py-1 text-[11px] font-medium">
                     <Layers className="h-4 w-4" />
                     {p.images.length}
                   </span>
                 )}
                 {/* Appel à l'action révélé */}
-                <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-semibold text-ink opacity-0 transition-opacity duration-200 group-hover/card:opacity-100">
+                <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-medium text-ink opacity-0 transition-opacity duration-200 group-hover/card:opacity-100">
                   Voir plus
                   <ArrowUpRight className="h-4 w-4" />
                 </span>
@@ -47,7 +47,7 @@ export function ProjectsGallery() {
               <div className="flex items-center justify-between gap-3 px-5 py-4">
                 <div className="min-w-0">
                   <p className="eyebrow">{p.type}</p>
-                  <p className="mt-1 truncate font-display text-lg font-semibold tracking-tight">
+                  <p className="mt-1 truncate font-display text-lg font-medium tracking-tight">
                     {projectTitle(p, locale)}
                   </p>
                 </div>

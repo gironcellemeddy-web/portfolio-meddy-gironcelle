@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Kanit } from "next/font/google";
+import { Geist, Kanit } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
@@ -10,17 +10,11 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-// Kanit : typographie signature (titres géants, nav, boutons) — DA motion.
-// Poids limités à ceux réellement utilisés (perf).
+// Kanit : titres, navigation, boutons (DESIGN.md). Deux graisses : 500 et 900.
 const kanit = Kanit({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "700", "900"],
+  weight: ["500", "900"],
 });
 
 const SITE_URL = "https://portfolio-meddy-gironcelle.vercel.app";
@@ -69,7 +63,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} ${kanit.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${kanit.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>

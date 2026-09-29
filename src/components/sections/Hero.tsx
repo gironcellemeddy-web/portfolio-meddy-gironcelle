@@ -35,7 +35,7 @@ export function Hero() {
       {/* Barre basse : accroche + contact */}
       <div className="flex flex-wrap items-end justify-between gap-6">
         <p
-          className="animate-fade-up max-w-[240px] font-light uppercase leading-snug tracking-wide text-muted sm:max-w-[300px] md:max-w-[360px] t-body-l"
+          className="animate-fade-up max-w-[240px] font-normal uppercase leading-snug tracking-wide text-muted sm:max-w-[300px] md:max-w-[360px] t-body-l"
           style={{ ...delay(300) }}
         >
           Un créatif en communication &amp; marketing digital, basé à La Réunion

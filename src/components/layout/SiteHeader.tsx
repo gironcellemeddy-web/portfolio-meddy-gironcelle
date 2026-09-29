@@ -38,7 +38,7 @@ export function SiteHeader() {
           scrolled || open ? "glass shadow-soft" : "border border-transparent"
         }`}
       >
-        <a href="#top" className="font-display text-base font-bold tracking-tight">
+        <a href="#top" className="font-display text-base font-medium tracking-tight">
           Meddy<span className="text-ember-text">.</span>
         </a>
 

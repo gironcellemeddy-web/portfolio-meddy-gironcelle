@@ -55,7 +55,6 @@
   --color-ember-soft: var(--ember-soft);
   --color-ember-text: var(--ember-text);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
   --font-display: var(--font-display);
   --radius-xl2: var(--radius);
   --radius-ui: var(--radius);
@@ -82,9 +81,10 @@ body {
 
 /* Chip / label mono premium */
 .eyebrow {
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.7rem;
-  letter-spacing: 0.22em;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted);
 }

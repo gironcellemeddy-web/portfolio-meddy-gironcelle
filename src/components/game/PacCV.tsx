@@ -739,7 +739,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
               <p className={`${pixelFont} text-[9px] uppercase`} style={{ color: `var(${KIND_VAR[popup.kind]})` }}>
                 {popup.cat} {collected[popup.kind]}/3 · {popup.sub}
               </p>
-              <h3 className="mt-2 text-base font-bold leading-snug">{popup.title}</h3>
+              <h3 className="mt-2 text-base font-medium leading-snug">{popup.title}</h3>
               <p className="mt-2 text-sm" style={{ color: "var(--pac-muted)" }}>{popup.detail}</p>
               {popup.place && (
                 <p className="mt-1 text-xs" style={{ color: "var(--pac-muted)" }}>{popup.place}</p>
