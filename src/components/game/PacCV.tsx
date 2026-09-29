@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Briefcase,
+  Diamond,
+  Heart,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
@@ -607,19 +609,19 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
         </p>
         <div className={`${pixelFont} flex items-center gap-4 text-[9px] sm:text-[11px]`}>
           <span>SCORE {score}</span>
-          <span aria-label={`${lives} vies`}>
+          <span aria-label={`${lives} vies`} className="flex items-center gap-1">
             {Array.from({ length: DIFFICULTIES[diff].lives }).map((_, i) => (
-              <span key={i} style={{ opacity: i < lives ? 1 : 0.18 }}>● </span>
+              <Heart key={i} aria-hidden className="inline h-4 w-4" style={{ opacity: i < lives ? 1 : 0.18 }} />
             ))}
           </span>
           <span aria-label={`${collected.diploma} diplômes sur 3`} style={{ color: "var(--wall-glow-primary)" }}>
-            ◆{collected.diploma}/3
+            <Diamond aria-hidden className="inline h-4 w-4 align-[-3px]" /> {collected.diploma}/3
           </span>
           <span aria-label={`${collected.quality} qualités sur 3`} style={{ color: "var(--pac-quality)" }}>
-            ◆{collected.quality}/3
+            <Diamond aria-hidden className="inline h-4 w-4 align-[-3px]" /> {collected.quality}/3
           </span>
           <span aria-label={`${collected.experience} expériences sur 3`} style={{ color: "var(--pac-exp)" }}>
-            ◆{collected.experience}/3
+            <Diamond aria-hidden className="inline h-4 w-4 align-[-3px]" /> {collected.experience}/3
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -675,9 +677,9 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
             </span>
             <span className="max-w-xs px-6 text-xs sm:text-sm" style={{ color: "var(--pac-text)" }}>
               Flèches / ZQSD ou glisse le doigt — collecte mes{" "}
-              <span style={{ color: "var(--wall-glow-primary)" }}>◆ diplômes</span>,{" "}
-              <span style={{ color: "var(--pac-quality)" }}>◆ qualités</span> et{" "}
-              <span style={{ color: "var(--pac-exp)" }}>◆ expériences</span>, et évite les fantômes.
+              <span style={{ color: "var(--wall-glow-primary)" }}>diplômes</span>,{" "}
+              <span style={{ color: "var(--pac-quality)" }}>qualités</span> et{" "}
+              <span style={{ color: "var(--pac-exp)" }}>expériences</span>, et évite les fantômes.
             </span>
 
             {/* Curseur de difficulté (change = nouvelle partie) */}
@@ -725,13 +727,13 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
                 style={{ background: "var(--glass-bg)", border: "1px solid var(--glass-border)" }}
               >
                 {popup.kind === "diploma" && (
-                  <GraduationCap className="h-6 w-6" style={{ color: `var(${KIND_VAR.diploma})` }} />
+                  <GraduationCap className="h-5 w-5" style={{ color: `var(${KIND_VAR.diploma})` }} />
                 )}
                 {popup.kind === "quality" && (
-                  <Star className="h-6 w-6" style={{ color: `var(${KIND_VAR.quality})` }} />
+                  <Star className="h-5 w-5" style={{ color: `var(${KIND_VAR.quality})` }} />
                 )}
                 {popup.kind === "experience" && (
-                  <Briefcase className="h-6 w-6" style={{ color: `var(${KIND_VAR.experience})` }} />
+                  <Briefcase className="h-5 w-5" style={{ color: `var(${KIND_VAR.experience})` }} />
                 )}
               </span>
               <p className={`${pixelFont} text-[9px] uppercase`} style={{ color: `var(${KIND_VAR[popup.kind]})` }}>
@@ -773,13 +775,13 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
                   className={`${pixelFont} inline-flex items-center gap-2 rounded-ui px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
                   style={{ background: "var(--wall-glow-primary)", color: "var(--pac-bg)" }}
                 >
-                  <Download className="h-3.5 w-3.5" /> LE CV COMPLET
+                  <Download className="h-4 w-4" /> LE CV COMPLET
                 </a>
                 <button
                   onClick={resetGame}
                   className={`${pixelFont} pac-glass inline-flex items-center gap-2 rounded-ui px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
                 >
-                  <RotateCcw className="h-3.5 w-3.5" /> REJOUER
+                  <RotateCcw className="h-4 w-4" /> REJOUER
                 </button>
               </div>
             </div>

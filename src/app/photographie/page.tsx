@@ -63,16 +63,16 @@ export default function PhotographiePage() {
         <Reveal delay={200}>
           <div className="mt-6 flex flex-wrap gap-2">
             <span className="inline-flex items-center gap-2 rounded-ui border border-line bg-surface px-4 py-2 text-xs font-medium text-muted">
-              <Smartphone className="h-3.5 w-3.5" /> iPhone 17 Pro
+              <Smartphone className="h-4 w-4" /> iPhone 17 Pro
             </span>
             <span className="inline-flex items-center gap-2 rounded-ui border border-line bg-surface px-4 py-2 text-xs font-medium text-muted">
-              <Smartphone className="h-3.5 w-3.5" /> Galaxy S22 Ultra
+              <Smartphone className="h-4 w-4" /> Galaxy S22 Ultra
             </span>
             <span className="inline-flex items-center gap-2 rounded-ui border border-line bg-surface px-4 py-2 text-xs font-medium text-muted">
-              <SlidersHorizontal className="h-3.5 w-3.5" /> Adobe Lightroom
+              <SlidersHorizontal className="h-4 w-4" /> Adobe Lightroom
             </span>
             <span className="inline-flex items-center gap-2 rounded-ui border border-line bg-surface px-4 py-2 text-xs font-medium text-muted">
-              <Images className="h-3.5 w-3.5" /> {photos.length} clichés
+              <Images className="h-4 w-4" /> {photos.length} clichés
             </span>
           </div>
         </Reveal>

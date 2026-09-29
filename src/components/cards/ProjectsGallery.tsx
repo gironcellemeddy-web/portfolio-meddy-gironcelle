@@ -35,14 +35,14 @@ export function ProjectsGallery() {
                 <div className="absolute inset-0 bg-ink/45 opacity-0 transition-opacity duration-500 group-hover/card:opacity-100" />
                 {p.images.length > 1 && (
                   <span className="absolute right-3 top-3 flex items-center gap-1 rounded-ui glass px-3 py-1 text-[11px] font-semibold">
-                    <Layers className="h-3 w-3" />
+                    <Layers className="h-4 w-4" />
                     {p.images.length}
                   </span>
                 )}
                 {/* Appel à l'action révélé */}
                 <span className="absolute bottom-3 left-3 flex translate-y-2 items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-semibold text-ink opacity-0 transition-all duration-500 group-hover/card:translate-y-0 group-hover/card:opacity-100">
                   Voir plus
-                  <ArrowUpRight className="h-3.5 w-3.5" />
+                  <ArrowUpRight className="h-4 w-4" />
                 </span>
               </div>
 

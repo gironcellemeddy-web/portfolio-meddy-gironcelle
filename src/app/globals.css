@@ -342,3 +342,6 @@ html {
 /* Bouton principal sur fond inversé (bloc contact, savoir-faire). */
 .on-ink .btn-primary { background: var(--paper); color: var(--ink); }
 .on-ink .btn-primary:hover { background: var(--ember); color: #fff; }
+
+/* Icônes (DESIGN.md) : un seul jeu, Lucide, trait de 1,75. */
+.lucide { stroke-width: 1.75; }

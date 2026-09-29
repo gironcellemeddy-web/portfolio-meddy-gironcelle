@@ -56,7 +56,7 @@ export function SiteHeader() {
             href="/photographie"
             className="font-display inline-flex items-center gap-2 rounded-ui border border-line px-4 py-2 text-sm font-medium uppercase tracking-wider text-ink transition-colors hover:border-ember hover:text-ember-text"
           >
-            <Camera className="h-3.5 w-3.5" />
+            <Camera className="h-4 w-4" />
             Photographie
           </Link>
         </nav>

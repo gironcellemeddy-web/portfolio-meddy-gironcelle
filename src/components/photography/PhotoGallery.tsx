@@ -70,10 +70,10 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
               <X className="h-5 w-5" />
             </button>
             <button onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label="Précédent" className="absolute left-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
-              <ChevronLeft className="h-6 w-6" />
+              <ChevronLeft className="h-5 w-5" />
             </button>
             <button onClick={(e) => { e.stopPropagation(); go(1); }} aria-label="Suivant" className="absolute right-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
-              <ChevronRight className="h-6 w-6" />
+              <ChevronRight className="h-5 w-5" />
             </button>
 
             <motion.div

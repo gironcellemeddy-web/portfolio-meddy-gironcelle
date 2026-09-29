@@ -83,7 +83,7 @@ export default function Home() {
                   download
                   className="inline-flex items-center gap-1 font-medium text-ink underline decoration-line underline-offset-4 transition-colors hover:text-ember-text"
                 >
-                  la version classique <Download className="h-3 w-3" />
+                  la version classique <Download className="h-4 w-4" />
                 </a>
               </p>
             </Reveal>

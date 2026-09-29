@@ -1,7 +1,6 @@
 import { Download } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { ContactButton } from "@/components/ui/ContactButton";
-import { InstagramIcon, LinkedinIcon } from "@/components/icons/BrandIcons";
 
 export function Contact() {
   return (
@@ -28,24 +27,22 @@ export function Contact() {
             </a>
           </div>
 
-          <div className="mt-10 flex items-center gap-3 border-t border-paper/15 pt-8">
-            <a
-              href="https://www.instagram.com/meddy.gir_974/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-              className="flex h-10 w-10 items-center justify-center rounded-ui border border-paper/25 transition-colors hover:border-ember hover:text-ember-text"
-            >
-              <InstagramIcon className="h-4.5 w-4.5" />
-            </a>
+          <div className="mt-10 flex items-center gap-6 border-t border-paper/15 pt-8 text-sm">
             <a
               href="https://www.linkedin.com/in/meddy-gironcelle-5337a02a4"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className="flex h-10 w-10 items-center justify-center rounded-ui border border-paper/25 transition-colors hover:border-ember hover:text-ember-text"
+              className="underline decoration-paper/30 underline-offset-4 transition-colors hover:decoration-paper"
             >
-              <LinkedinIcon className="h-4.5 w-4.5" />
+              LinkedIn
+            </a>
+            <a
+              href="https://www.instagram.com/meddy.gir_974/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-paper/30 underline-offset-4 transition-colors hover:decoration-paper"
+            >
+              Instagram
             </a>
           </div>
         </div>
