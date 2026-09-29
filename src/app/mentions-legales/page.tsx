@@ -3,7 +3,7 @@ import Link from "next/link";
 import { LegalPage } from "@/components/layout/LegalPage";
 
 export const metadata: Metadata = {
-  title: "Mentions légales — Meddy Gironcelle",
+  title: "Mentions légales | Meddy Gironcelle",
   description:
     "Identité de l'éditeur, hébergeur, propriété intellectuelle et crédits du portfolio de Meddy Gironcelle.",
   alternates: { canonical: "/mentions-legales" },
@@ -48,7 +48,7 @@ export default function MentionsLegales() {
           · Contact : <a href="mailto:privacy@vercel.com">privacy@vercel.com</a>
         </li>
         <li>
-          Téléphone : non communiqué par l&apos;hébergeur — contact par courriel ci-dessus
+          Téléphone : non communiqué par l&apos;hébergeur, contact par courriel ci-dessus
         </li>
       </ul>
 
@@ -77,7 +77,7 @@ export default function MentionsLegales() {
 
       <h2>4. Crédits et licences</h2>
       <ul>
-        <li>Développement : Next.js, React, Tailwind CSS (licence MIT) — icônes Lucide (licence ISC).</li>
+        <li>Développement : Next.js, React, Tailwind CSS (licence MIT). Icônes Lucide (licence ISC).</li>
         <li>Typographies : Kanit et Geist (licence SIL Open Font), servies depuis ce site.</li>
         <li>
           Carte 3D : MapLibre GL JS (licence BSD) · données cartographiques ©{" "}
@@ -91,8 +91,7 @@ export default function MentionsLegales() {
         </li>
         <li>Contour géographique de l&apos;île : données ouvertes IGN / OpenStreetMap (licence ODbL).</li>
         <li>
-          Effets visuels : Paper Shaders (licence Apache 2.0), ShaderGradient,
-          three.js, React Three Fiber et liquid-glass-react (licence MIT).
+          Effet métal du nom : Paper Shaders (licence Apache 2.0).
         </li>
       </ul>
 

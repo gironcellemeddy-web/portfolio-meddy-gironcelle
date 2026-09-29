@@ -8,12 +8,12 @@ export default function NotFound() {
     <main className="flex min-h-svh flex-col items-center justify-center gap-6 px-5 text-center">
       <h1
         className="font-display font-black uppercase leading-none tracking-tight t-display"
-        aria-label="Erreur 404 — page introuvable"
+        aria-label="Erreur 404 : page introuvable"
       >
         404
       </h1>
       <p className="max-w-sm text-muted">
-        Cette page n&apos;existe pas (ou plus). Le portfolio, lui, est bien là.
+        Cette page n&apos;existe pas.
       </p>
       <Link
         href="/"

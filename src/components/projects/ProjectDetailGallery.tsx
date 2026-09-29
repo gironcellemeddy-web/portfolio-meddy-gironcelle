@@ -54,7 +54,7 @@ export function ProjectDetailGallery({
           >
             <Image
               src={im.src}
-              alt={`${title} — ${i + 1}`}
+              alt={`${title}, visuel ${i + 1} sur ${images.length}`}
               width={im.width}
               height={im.height}
               sizes="(max-width: 640px) 100vw, 50vw"
@@ -102,7 +102,7 @@ export function ProjectDetailGallery({
               className="relative flex max-h-[90vh] max-w-2xl flex-col"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={images[active].src} alt={`${title} — ${active + 1}`} className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl" />
+              <img src={images[active].src} alt={`${title}, visuel ${active + 1} sur ${images.length}`} className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl" />
               <p className="mt-2 text-center text-xs text-white/60">{active + 1} / {images.length}</p>
             </motion.div>
           </motion.div>

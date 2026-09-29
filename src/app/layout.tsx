@@ -34,13 +34,13 @@ export async function generateMetadata(): Promise<Metadata> {
       type: "website",
       locale: "fr_FR",
       url: "/",
-      siteName: "Meddy Gironcelle — Portfolio",
+      siteName: "Portfolio de Meddy Gironcelle",
       images: [
         {
           url: "/photos/photo-01.jpg",
           width: 2000,
           height: 1500,
-          alt: "Photographie de paysage — Meddy Gironcelle",
+          alt: "Photographie de paysage de Meddy Gironcelle",
         },
       ],
     },
@@ -67,7 +67,7 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        {/* Thème sombre PAR DÉFAUT (DA dark-first), clair si choisi — anti-flash. */}
+        {/* Thème sombre par défaut, clair si choisi ; évite le flash au chargement. */}
         <script
           dangerouslySetInnerHTML={{
             __html:

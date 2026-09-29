@@ -6,9 +6,9 @@ import { Camera, Gamepad2, Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const ANCHORS = [
-  { href: "#travaux", label: "Travaux" },
+  { href: "#travaux", label: "Réalisations" },
   { href: "#a-propos", label: "À propos" },
-  { href: "#jeu", label: "Arcade" },
+  { href: "#jeu", label: "Jeu" },
   { href: "#contact", label: "Contact" },
 ];
 

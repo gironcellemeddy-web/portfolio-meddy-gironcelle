@@ -1,83 +1,13 @@
 {
   "meta": {
-    "title": "Meddy Gironcelle — Communication & Marketing digital",
-    "description": "Portfolio de Meddy Gironcelle, diplômé d'un Master 2 en communication (Université de La Réunion). Réalisations conçues en stage pour la CMA Réunion — carrousels Instagram, affiches, publications — et photographie de paysage."
-  },
-  "profile": {
-    "name": "Meddy Gironcelle",
-    "firstName": "Meddy",
-    "lastName": "Gironcelle",
-    "cv": "Télécharger mon CV",
-    "role": "Communication & Marketing digital",
-    "statusAvailable": "Disponible pour un poste",
-    "bio": "Diplômé d'un Master 2 en Sciences de l'Information et de la Communication (Communication, Culture & Médias) à l'Université de La Réunion. Créatif, rigoureux et curieux, j'aspire à accompagner les organisations dans leur communication et leur stratégie de contenu.",
-    "photoAlt": "Photo de profil de Meddy Gironcelle",
-    "photoPlaceholder": "Photo à ajouter"
-  },
-  "social": {
-    "title": "Réseaux sociaux",
-    "followersLabel": "abonnés",
-    "visit": "Voir le profil"
-  },
-  "stack": {
-    "title": "Compétences & outils",
-    "subtitle": "Communication, création et data",
-    "languages": "Langues"
-  },
-  "location": {
-    "title": "Localisation",
-    "region": "La Réunion (974)",
-    "placeholder": "Adresse à fournir pour centrer la carte"
+    "title": "Meddy Gironcelle, diplômé en communication à La Réunion",
+    "description": "Portfolio de Meddy Gironcelle, diplômé d'un Master 2 Information et communication. Visuels conçus en stage pour la CMA Réunion et photographie de paysage."
   },
   "projects": {
-    "title": "Réalisations",
-    "subtitle": "Stages CMA Réunion & EDF",
-    "count": "13 réalisations",
-    "back": "Retour",
-    "imagesLabel": "images",
-    "view": "Voir",
+    "back": "Retour à l'accueil",
+    "imagesLabel": "visuels",
     "close": "Fermer",
     "prev": "Précédent",
-    "next": "Suivant",
-    "carrousels": {
-      "title": "Carrousels Instagram CMA",
-      "description": "Série de 8 carrousels sur les métiers de l'artisanat réunionnais."
-    },
-    "ligne": {
-      "title": "Ligne éditoriale digitale 2026",
-      "description": "Stratégie et planning éditorial Instagram pour la CMA Réunion."
-    },
-    "pain": {
-      "title": "Affiche Fête du Pain 2026",
-      "description": "Création graphique de l'affiche officielle de l'événement."
-    },
-    "metisse": {
-      "title": "Pages magazine Métisse",
-      "description": "Conception de deux pages pour le magazine Métisse."
-    },
-    "brasPanon": {
-      "title": "Foire agricole de Bras-Panon",
-      "description": "Publications réseaux (post & story) pour la foire agricole."
-    },
-    "mode": {
-      "title": "Publications Facebook CMAR",
-      "description": "Couverture et posts Facebook pour la Chambre de Métiers."
-    }
-  },
-  "links": {
-    "title": "Liens utiles",
-    "cma": "CMA Réunion",
-    "edf": "EDF Réunion",
-    "resume": "Télécharger mon CV"
-  },
-  "controls": {
-    "toggleTheme": "Changer de thème",
-    "toggleLanguage": "Changer de langue",
-    "light": "Clair",
-    "dark": "Sombre"
-  },
-  "footer": {
-    "rights": "Tous droits réservés.",
-    "builtWith": "Conçu avec Next.js & Tailwind CSS."
+    "next": "Suivant"
   }
 }

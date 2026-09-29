@@ -676,10 +676,10 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
                 : "PRÊT ?"}
             </span>
             <span className="max-w-xs px-6 text-xs sm:text-sm" style={{ color: "var(--pac-text)" }}>
-              Flèches / ZQSD ou glisse le doigt — collecte mes{" "}
-              <span style={{ color: "var(--wall-glow-primary)" }}>diplômes</span>,{" "}
-              <span style={{ color: "var(--pac-quality)" }}>qualités</span> et{" "}
-              <span style={{ color: "var(--pac-exp)" }}>expériences</span>, et évite les fantômes.
+              Jouez avec les flèches, les touches ZQSD ou le doigt. Collectez mes{" "}
+              <span style={{ color: "var(--wall-glow-primary)" }}>diplômes</span>, mes{" "}
+              <span style={{ color: "var(--pac-quality)" }}>qualités</span> et mes{" "}
+              <span style={{ color: "var(--pac-exp)" }}>expériences</span> en évitant les fantômes.
             </span>
 
             {/* Curseur de difficulté (change = nouvelle partie) */}
@@ -713,7 +713,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
               onClick={() => setPhase("playing")}
               className={`${pixelFont} pac-glass rounded-ui px-4 py-2 text-[9px] transition-opacity hover:opacity-75 sm:text-[10px]`}
             >
-              APPUIE POUR JOUER
+              APPUYEZ POUR JOUER
             </button>
           </div>
         )}
@@ -765,8 +765,8 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
               <p className={`${pixelFont} mt-3 text-[10px]`}>SCORE FINAL : {score}</p>
               <p className="mt-3 text-sm" style={{ color: "var(--pac-muted)" }}>
                 {phase === "win"
-                  ? "Diplômes, qualités et expériences : vous connaissez mon CV par cœur. On en parle ?"
-                  : "Les fantômes ont gagné cette fois… mais mon parcours reste consultable !"}
+                  ? "Vous connaissez maintenant mon parcours. On en parle ?"
+                  : "Partie perdue. Mon parcours reste disponible dans le CV."}
               </p>
               <div className="mt-5 flex flex-col items-center gap-2">
                 <a
@@ -775,7 +775,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
                   className={`${pixelFont} inline-flex items-center gap-2 rounded-ui px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
                   style={{ background: "var(--wall-glow-primary)", color: "var(--pac-bg)" }}
                 >
-                  <Download className="h-4 w-4" /> LE CV COMPLET
+                  <Download className="h-4 w-4" /> TÉLÉCHARGER LE CV
                 </a>
                 <button
                   onClick={resetGame}

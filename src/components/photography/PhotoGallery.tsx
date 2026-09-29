@@ -46,7 +46,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
           >
             <Image
               src={p.src}
-              alt={`Photographie de paysage ${i + 1} — Meddy Gironcelle`}
+              alt={`Photographie de paysage ${i + 1} sur ${photos.length}, par Meddy Gironcelle`}
               width={p.width}
               height={p.height}
               sizes="(max-width: 640px) 50vw, (max-width: 768px) 50vw, 33vw"
@@ -89,7 +89,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={photos[active].src}
-                alt={`Photographie ${active + 1} — Meddy Gironcelle`}
+                alt={`Photographie ${active + 1} sur ${photos.length}, par Meddy Gironcelle`}
                 className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl"
               />
               <p className="mt-3 text-center text-xs tracking-wide text-white/60">

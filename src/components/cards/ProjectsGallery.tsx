@@ -39,7 +39,7 @@ export function ProjectsGallery() {
                 )}
                 {/* Appel à l'action révélé */}
                 <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-medium text-ink opacity-0 transition-opacity duration-200 group-hover/card:opacity-100">
-                  Voir plus
+                  Voir la série
                   <ArrowUpRight className="h-4 w-4" />
                 </span>
               </div>

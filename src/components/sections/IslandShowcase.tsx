@@ -9,7 +9,7 @@ import { ISLAND_PATH, ISLAND_VIEWBOX, ISLAND_W, ISLAND_H } from "@/lib/islandSha
 
 /* Relief 3D réel de La Réunion (MapLibre + tuiles d'élévation) en toile de
    fond, surmonté de la silhouette de l'île dans laquelle défilent mes
-   photographies (fondu enchaîné + lent zoom façon Ken Burns).
+   photographies (fondu enchaîné).
    MapLibre n'est chargé QUE lorsque la section approche de l'écran : le reste
    du site n'en supporte pas le poids. */
 
@@ -136,11 +136,11 @@ export function IslandShowcase() {
 
       <div className="relative mx-auto flex max-w-6xl flex-col items-center gap-10 px-5">
         <div className="text-center">
-          <p className="eyebrow mb-3">/ 04 — Photographie</p>
+          <p className="eyebrow mb-3">04</p>
           <h2
             className="font-display font-black uppercase leading-[0.95] tracking-tight t-h2"
           >
-            Mon île, mon regard
+            Photographie de paysage
           </h2>
         </div>
 
@@ -202,7 +202,7 @@ export function IslandShowcase() {
           href="/photographie"
           className="btn btn-secondary"
         >
-          Voir les {photos.length} photographies
+          Voir les {photos.length} photos
           <ArrowUpRight className="h-4 w-4" />
         </Link>
       </div>

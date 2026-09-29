@@ -8,16 +8,16 @@ import { Reveal } from "@/components/ui/Reveal";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 export const metadata: Metadata = {
-  title: "Photographie — Meddy Gironcelle",
+  title: "Photographie | Meddy Gironcelle",
   description:
     "Photographie de paysage par Meddy Gironcelle : 78 clichés pris à l'iPhone 17 Pro et au Galaxy S22 Ultra, retouchés sous Lightroom.",
   alternates: { canonical: "/photographie" },
   openGraph: {
-    title: "Photographie — Meddy Gironcelle",
+    title: "Photographie | Meddy Gironcelle",
     description: "78 photographies de paysage, iPhone 17 Pro & Galaxy S22 Ultra, retouche Lightroom.",
     url: "/photographie",
     type: "website",
-    images: [{ url: "/photos/photo-01.jpg", width: 2000, height: 1500, alt: "Photographie de paysage — Meddy Gironcelle" }],
+    images: [{ url: "/photos/photo-01.jpg", width: 2000, height: 1500, alt: "Photographie de paysage de Meddy Gironcelle" }],
   },
 };
 
@@ -31,7 +31,7 @@ export default function PhotographiePage() {
           className="group inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors hover:text-ink"
         >
           <ArrowLeft className="h-4 w-4" />
-          Retour au portfolio
+          Retour à l&apos;accueil
         </Link>
         <div className="flex items-center gap-3">
           <ThemeToggle />
@@ -44,7 +44,7 @@ export default function PhotographiePage() {
       {/* Intro */}
       <div className="mb-14 max-w-3xl">
         <Reveal>
-          <p className="eyebrow mb-4">Hors des sentiers du marketing</p>
+          <p className="eyebrow mb-4">En dehors du travail</p>
         </Reveal>
         <Reveal delay={60}>
           <h1 className="font-display text-5xl font-black leading-[0.95] tracking-tight sm:text-7xl">
@@ -53,11 +53,9 @@ export default function PhotographiePage() {
         </Reveal>
         <Reveal delay={140}>
           <p className="mt-6 text-lg leading-relaxed text-muted sm:text-xl">
-            Amateur et passionné de <span className="font-medium text-ink">photographie de
-            paysage</span>. J&apos;en fais un véritable terrain d&apos;expérimentation :
-            cadrage, lumière, matière et retouche. Mes clichés les plus récents sont
-            réalisés à l&apos;<span className="font-medium text-ink">iPhone 17 Pro</span>,
-            les précédents au Galaxy S22 Ultra — tous retouchés sous Lightroom.
+            Je photographie des paysages, à La Réunion et en voyage. Mes photos récentes
+            sont prises à l&apos;iPhone 17 Pro, les plus anciennes au Galaxy S22 Ultra. Je
+            les retouche toutes sous Lightroom.
           </p>
         </Reveal>
         <Reveal delay={200}>
@@ -72,7 +70,7 @@ export default function PhotographiePage() {
               <SlidersHorizontal className="h-4 w-4" /> Adobe Lightroom
             </span>
             <span className="inline-flex items-center gap-2 rounded-ui border border-line bg-surface px-4 py-2 text-xs font-medium text-muted">
-              <Images className="h-4 w-4" /> {photos.length} clichés
+              <Images className="h-4 w-4" /> {photos.length} photos
             </span>
           </div>
         </Reveal>

@@ -1,83 +1,13 @@
 {
   "meta": {
-    "title": "Meddy Gironcelle — Communication & Digital Marketing",
-    "description": "Portfolio of Meddy Gironcelle, Master's graduate in communication (University of La Réunion). Work produced during internships for CMA Réunion — Instagram carousels, posters, social posts — and landscape photography."
-  },
-  "profile": {
-    "name": "Meddy Gironcelle",
-    "firstName": "Meddy",
-    "lastName": "Gironcelle",
-    "cv": "Download my résumé",
-    "role": "Digital Communication & Marketing",
-    "statusAvailable": "Available for a position",
-    "bio": "Holder of a Master's in Information & Communication Sciences (Communication, Culture & Media) from the University of Réunion. Creative, rigorous and curious, I aspire to support organisations with their communication and content strategy.",
-    "photoAlt": "Profile picture of Meddy Gironcelle",
-    "photoPlaceholder": "Photo to add"
-  },
-  "social": {
-    "title": "Social networks",
-    "followersLabel": "followers",
-    "visit": "View profile"
-  },
-  "stack": {
-    "title": "Skills & tools",
-    "subtitle": "Communication, design and data",
-    "languages": "Languages"
-  },
-  "location": {
-    "title": "Location",
-    "region": "Réunion Island (974)",
-    "placeholder": "Address needed to center the map"
+    "title": "Meddy Gironcelle, communication graduate in Réunion Island",
+    "description": "Portfolio of Meddy Gironcelle, holder of a Master's degree in information and communication. Visuals created during an internship at CMA Réunion, and landscape photography."
   },
   "projects": {
-    "title": "Work",
-    "subtitle": "CMA Réunion & EDF internships",
-    "count": "13 works",
-    "back": "Back",
-    "imagesLabel": "images",
-    "view": "View",
+    "back": "Back to home",
+    "imagesLabel": "visuals",
     "close": "Close",
     "prev": "Previous",
-    "next": "Next",
-    "carrousels": {
-      "title": "CMA Instagram carousels",
-      "description": "A series of 8 carousels on Réunion craft trades."
-    },
-    "ligne": {
-      "title": "2026 digital editorial line",
-      "description": "Instagram content strategy and schedule for CMA Réunion."
-    },
-    "pain": {
-      "title": "Bread Festival 2026 poster",
-      "description": "Graphic design of the event's official poster."
-    },
-    "metisse": {
-      "title": "Métisse magazine pages",
-      "description": "Design of two pages for Métisse magazine."
-    },
-    "brasPanon": {
-      "title": "Bras-Panon agricultural fair",
-      "description": "Social posts (feed & story) for the agricultural fair."
-    },
-    "mode": {
-      "title": "CMAR Facebook posts",
-      "description": "Facebook cover and posts for the Chamber of Trades."
-    }
-  },
-  "links": {
-    "title": "Useful links",
-    "cma": "CMA Réunion",
-    "edf": "EDF Réunion",
-    "resume": "Download my résumé"
-  },
-  "controls": {
-    "toggleTheme": "Toggle theme",
-    "toggleLanguage": "Toggle language",
-    "light": "Light",
-    "dark": "Dark"
-  },
-  "footer": {
-    "rights": "All rights reserved.",
-    "builtWith": "Built with Next.js & Tailwind CSS."
+    "next": "Next"
   }
 }

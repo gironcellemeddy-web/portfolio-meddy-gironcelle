@@ -1,28 +1,27 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
+import { photos } from "@/lib/photos";
 
-// Section services : fond inversé (encre/papier selon le thème), coins
-// supérieurs arrondis, liste numérotée. Chaque service est adossé à une
-// preuve VISIBLE dans le portfolio et renvoie vers elle (cohérence
-// promesse ↔ démonstration).
+// Savoir-faire : fond inversé, liste numérotée. Chaque ligne décrit un fait
+// tiré du CV et renvoie vers la preuve visible sur le site.
 const SERVICES = [
   {
     name: "Réseaux sociaux",
-    desc: "Animation de communautés et formats natifs (Meta Business) : carrousels, stories et publications pensés pour l'engagement.",
-    proofLabel: "Voir les carrousels & publications",
+    desc: "J'ai conçu la stratégie éditoriale des réseaux sociaux de la CMA Réunion, présentée à sa commission communication. J'ai réalisé ses carrousels Instagram et ses publications Facebook.",
+    proofLabel: "Voir les carrousels",
     href: "#travaux",
   },
   {
     name: "Création graphique",
-    desc: "Affiches, pages magazine et supports print ou digitaux conçus sur Canva et Illustrator, toujours au service du message.",
-    proofLabel: "Voir les affiches & pages magazine",
+    desc: "J'ai réalisé des affiches événementielles et des pages de magazine sur Canva.",
+    proofLabel: "Voir les affiches",
     href: "#travaux",
   },
   {
     name: "Photographie",
-    desc: "Prises de vue de paysage à l'iPhone 17 Pro et retouche Lightroom : un œil entraîné à cadrer, exposer et raconter.",
-    proofLabel: "Voir la galerie (36 clichés)",
+    desc: "Je photographie des paysages et je retouche mes images sous Lightroom.",
+    proofLabel: `Voir les ${photos.length} photos`,
     href: "/photographie",
   },
 ];
@@ -35,7 +34,7 @@ export function Services() {
     >
       <Reveal>
         <p className="eyebrow mb-3 text-center" style={{ color: "color-mix(in srgb, var(--paper) 62%, transparent)" }}>
-          / 01 — Savoir-faire
+          01
         </p>
         <h2
           className="font-display mb-16 text-center font-black uppercase leading-none tracking-tight sm:mb-20 md:mb-28 t-h1"

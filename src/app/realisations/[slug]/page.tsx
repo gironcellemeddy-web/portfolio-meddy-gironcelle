@@ -20,9 +20,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = getProject(slug);
   if (!p) return {};
   const locale = await getLocale();
-  const title = `${projectTitle(p, locale)} — Meddy Gironcelle`;
+  const title = `${projectTitle(p, locale)} | Meddy Gironcelle`;
   const cover = projectCover(p);
-  const description = `${p.type} conçu en stage par Meddy Gironcelle pour la CMA Réunion — ${p.images.length} visuel${p.images.length > 1 ? "s" : ""}.`;
+  const description = `${projectTitle(p, locale)} : réalisation conçue en stage par Meddy Gironcelle pour la CMA Réunion, en ${p.images.length} visuel${p.images.length > 1 ? "s" : ""}.`;
   return {
     title,
     description,

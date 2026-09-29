@@ -27,9 +27,9 @@ const PERSON_JSONLD = {
   name: "Meddy Gironcelle",
   url: "https://portfolio-meddy-gironcelle.vercel.app/",
   email: "mailto:gironcellemeddy@gmail.com",
-  jobTitle: "Communication & marketing digital",
   description:
-    "Diplômé d'un Master 2 en Sciences de l'Information et de la Communication (Université de La Réunion). Réseaux sociaux, création graphique, photographie de paysage.",
+    "Diplômé d'un Master 2 Information et communication de l'Université de La Réunion. Stages en communication à la CMA Réunion et à EDF Réunion.",
+  knowsAbout: ["Réseaux sociaux", "Création graphique", "Rédaction", "Photographie"],
   address: { "@type": "PostalAddress", addressRegion: "La Réunion", addressCountry: "FR" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Université de La Réunion" },
   knowsLanguage: ["fr", "en"],
@@ -56,32 +56,32 @@ export default function Home() {
         <IslandShowcase />
         <Contact />
 
-        {/* Bonus arcade — mon parcours en jeu, tout en bas de page */}
+        {/* Jeu : mon parcours en version arcade, en bas de page */}
         <section
           id="jeu"
           className={`${pressStart.variable} anchor mx-auto w-full max-w-4xl px-5 pb-16 pt-8 sm:pt-12`}
         >
           <Reveal>
-            <p className="eyebrow mb-3">/ 06 — Bonus arcade</p>
+            <p className="eyebrow mb-3">06</p>
           </Reveal>
           <div className="mb-8 flex flex-wrap items-end justify-between gap-6">
             <Reveal delay={60}>
               <h2
                 className="font-display max-w-xl font-black uppercase leading-[1.02] tracking-tight t-h2"
               >
-                Mon parcours, version arcade
+                Mon parcours en jeu
               </h2>
             </Reveal>
             <Reveal delay={140}>
               <p className="max-w-xs text-sm leading-relaxed text-muted">
-                Guidez la sphère, évitez les fantômes et collectez mes diplômes, qualités et
-                expériences pro — chaque losange dévoile un pan de mon CV. Pas le temps ?{" "}
+                Déplacez la sphère dans le labyrinthe : chaque losange ouvre une étape de mon CV.
+                Pressé ?{" "}
                 <a
                   href="/cv-meddy-gironcelle.pdf"
                   download
                   className="inline-flex items-center gap-1 font-medium text-ink underline decoration-line underline-offset-4 transition-colors hover:text-ember-text"
                 >
-                  la version classique <Download className="h-4 w-4" />
+                  Téléchargez le CV <Download className="h-4 w-4" />
                 </a>
               </p>
             </Reveal>

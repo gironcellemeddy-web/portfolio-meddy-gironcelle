@@ -4,10 +4,10 @@ import Link from "next/link";
 // réseaux et liens légaux (LCEN / RGPD). Les ancres (#travaux…) sont
 // préfixées par "/" pour fonctionner depuis n'importe quelle page.
 const NAV = [
-  { href: "/#travaux", label: "Travaux" },
+  { href: "/#travaux", label: "Réalisations" },
   { href: "/#a-propos", label: "À propos" },
   { href: "/photographie", label: "Photographie" },
-  { href: "/#jeu", label: "Arcade" },
+  { href: "/#jeu", label: "Jeu" },
   { href: "/cv-meddy-gironcelle.pdf", label: "CV", download: true },
 ];
 
@@ -70,7 +70,7 @@ export function SiteFooter() {
           </Link>
         ))}
         <span aria-hidden>·</span>
-        <p>© {new Date().getFullYear()} Meddy Gironcelle — Tous droits réservés</p>
+        <p>© {new Date().getFullYear()} Meddy Gironcelle. Tous droits réservés.</p>
       </nav>
     </footer>
   );

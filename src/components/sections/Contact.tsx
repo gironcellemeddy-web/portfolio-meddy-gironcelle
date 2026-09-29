@@ -8,12 +8,12 @@ export function Contact() {
       <Reveal>
         <div className="on-ink r-ui relative overflow-hidden bg-ink px-6 py-16 text-paper sm:px-14 sm:py-24">
 
-          <p className="eyebrow mb-5 text-paper/60">/ 05 — Contact</p>
+          <p className="eyebrow mb-5 text-paper/60">05</p>
           <h2 className="font-display max-w-2xl text-4xl font-black leading-[1.02] tracking-tight sm:text-6xl">
-            Un projet, un poste, une collaboration ?
+            Vous recrutez en communication ?
           </h2>
           <p className="mt-5 max-w-md text-paper/70">
-            Disponible pour un poste en communication et marketing digital. Parlons-en.
+            Je cherche un poste à La Réunion. Écrivez-moi ou téléchargez mon CV.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">

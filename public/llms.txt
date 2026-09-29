@@ -1,4 +1,4 @@
-# Meddy Gironcelle — Portfolio
+# Portfolio de Meddy Gironcelle
 
 > Portfolio personnel de Meddy Gironcelle, diplômé d'un Master 2 en Sciences de l'Information et de la Communication (Université de La Réunion), spécialisé en communication et marketing digital, basé à La Réunion (France). Site non marchand : il présente des réalisations conçues en stage, une galerie de photographies de paysage et un mini-jeu qui retrace son parcours.
 
@@ -13,7 +13,7 @@ Ce fichier aide les assistants et moteurs IA à comprendre et citer ce site. Lan
 - Réseaux : https://www.linkedin.com/in/meddy-gironcelle-5337a02a4 · https://www.instagram.com/meddy.gir_974/
 
 ## Pages principales
-- [Accueil](https://portfolio-meddy-gironcelle.vercel.app/) : présentation, savoir-faire, projets phares, contact, mini-jeu « Pac-CV »
+- [Accueil](https://portfolio-meddy-gironcelle.vercel.app/) : présentation, savoir-faire, réalisations, parcours, photographie, contact et jeu « Pac-CV »
 - [Photographie](https://portfolio-meddy-gironcelle.vercel.app/photographie) : 78 photographies de paysage (iPhone 17 Pro, Galaxy S22 Ultra, retouche Lightroom)
 - [CV (PDF)](https://portfolio-meddy-gironcelle.vercel.app/cv-meddy-gironcelle.pdf)
 

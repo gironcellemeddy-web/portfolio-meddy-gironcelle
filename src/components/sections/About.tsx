@@ -1,15 +1,22 @@
 import { Download } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 
-const BIO =
-  "Diplômé d'un Master 2 en Sciences de l'Information et de la Communication à l'Université de La Réunion, je conçois des lignes éditoriales, des contenus et des campagnes qui donnent de la voix aux marques. Rigoureux et animé par une forte curiosité, je m'engage dans chaque mission avec adaptabilité et sens du collectif.";
+// Parcours tiré du CV : chaque phrase est un fait vérifiable.
+const BIO = [
+  "Je suis diplômé d'un Master 2 Information et communication de l'Université de La Réunion, mention Bien.",
+  "À la CMA Réunion, j'ai conçu la stratégie éditoriale de ses réseaux sociaux.",
+  "À EDF Réunion, j'ai audité le réseau d'écrans d'affichage dynamique de ses sites.",
+  "Auparavant, j'ai réalisé des reportages et des montages audio pour RTL Réunion.",
+];
 
+// Compétences et langues telles qu'elles figurent sur le CV.
 const CHIPS = [
-  "Éditorial",
+  "Canva",
   "Réseaux sociaux",
-  "Création de contenu",
+  "Rédaction",
   "Retouche photo",
-  "Français · Créole · Anglais B1",
+  "Anglais B1",
+  "Créole réunionnais",
 ];
 
 export function About() {
@@ -19,7 +26,7 @@ export function About() {
       className="anchor s-section-lg relative flex flex-col items-center justify-center gap-10 px-5 sm:gap-14 sm:px-8 md:gap-16 md:px-10"
     >
       <Reveal>
-        <p className="eyebrow mb-3 text-center">/ 03 — À propos</p>
+        <p className="eyebrow mb-3 text-center">03</p>
         <h2
           className="font-display text-center font-black uppercase leading-none tracking-tight t-h1"
         >
@@ -28,7 +35,11 @@ export function About() {
       </Reveal>
 
       <Reveal delay={40}>
-        <p className="t-body-l max-w-[620px] text-center font-medium text-ink">{BIO}</p>
+        <div className="t-body-l max-w-[620px] space-y-3 text-center text-ink">
+          {BIO.map((line) => (
+            <p key={line}>{line}</p>
+          ))}
+        </div>
       </Reveal>
 
       <Reveal delay={80}>
