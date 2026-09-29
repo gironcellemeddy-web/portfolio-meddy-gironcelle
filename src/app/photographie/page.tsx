@@ -9,15 +9,14 @@ import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 export const metadata: Metadata = {
   title: "Photographie | Meddy Gironcelle",
-  description:
-    "Photographie de paysage par Meddy Gironcelle : 78 clichés pris à l'iPhone 17 Pro et au Galaxy S22 Ultra, retouchés sous Lightroom.",
+  description: `Photographie de paysage par Meddy Gironcelle : ${photos.length} photos prises à l'iPhone 17 Pro et au Galaxy S22 Ultra, retouchées sous Lightroom.`,
   alternates: { canonical: "/photographie" },
   openGraph: {
     title: "Photographie | Meddy Gironcelle",
-    description: "78 photographies de paysage, iPhone 17 Pro & Galaxy S22 Ultra, retouche Lightroom.",
+    description: `${photos.length} photographies de paysage, iPhone 17 Pro et Galaxy S22 Ultra, retouche Lightroom.`,
     url: "/photographie",
     type: "website",
-    images: [{ url: "/photos/photo-01.jpg", width: 2000, height: 1500, alt: "Photographie de paysage de Meddy Gironcelle" }],
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Portfolio de Meddy Gironcelle" }],
   },
 };
 

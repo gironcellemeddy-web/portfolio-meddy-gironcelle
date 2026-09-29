@@ -35,20 +35,11 @@ export async function generateMetadata(): Promise<Metadata> {
       locale: "fr_FR",
       url: "/",
       siteName: "Portfolio de Meddy Gironcelle",
-      images: [
-        {
-          url: "/photos/photo-01.jpg",
-          width: 2000,
-          height: 1500,
-          alt: "Photographie de paysage de Meddy Gironcelle",
-        },
-      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/photos/photo-01.jpg"],
     },
   };
 }
