@@ -3,7 +3,6 @@ import { Geist, Geist_Mono, Kanit } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
-import { BackgroundDecor } from "@/components/decor/BackgroundDecor";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -83,7 +82,6 @@ export default async function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col">
-        <BackgroundDecor />
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
         {/* Mesure d'audience anonyme (sans cookie, conforme RGPD) :
             visiteurs, visiteurs uniques, pages vues, pays, appareils.

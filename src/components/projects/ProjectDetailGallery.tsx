@@ -50,7 +50,7 @@ export function ProjectDetailGallery({
           <button
             key={im.src}
             onClick={() => setActive(i)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-[var(--radius-xl2)] border border-line transition-colors hover:border-cobalt focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-[var(--radius-xl2)] border border-line transition-colors hover:border-ink focus:outline-none"
           >
             <Image
               src={im.src}

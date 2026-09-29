@@ -32,7 +32,7 @@ export function ProjectsGallery() {
                   className="h-auto w-full transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.05]"
                 />
                 {/* Voile qui apparaît au survol */}
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent opacity-0 transition-opacity duration-500 group-hover/card:opacity-100" />
+                <div className="absolute inset-0 bg-ink/45 opacity-0 transition-opacity duration-500 group-hover/card:opacity-100" />
                 {p.images.length > 1 && (
                   <span className="absolute right-3 top-3 flex items-center gap-1 rounded-full glass px-2.5 py-1 text-[11px] font-semibold">
                     <Layers className="h-3 w-3" />

@@ -36,7 +36,7 @@ export function SiteHeader() {
 
       <div
         className={`relative flex w-full max-w-6xl items-center justify-between rounded-full px-4 py-2 sm:px-5 ${
-          scrolled || open ? "glass glass-liquid shadow-soft" : "border border-transparent"
+          scrolled || open ? "glass shadow-soft" : "border border-transparent"
         }`}
       >
         <a href="#top" className="font-display text-base font-bold tracking-tight">

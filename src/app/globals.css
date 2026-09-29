@@ -9,22 +9,19 @@
   --line: #e6e4dc;
   --muted: #6c6a63;
   --muted-2: #6b6961; /* 4,99:1 sur --paper (AA) */
-  /* Accents : orange braise (signature) + cobalt (fonctionnel) */
+  /* Accent unique : la braise (DESIGN.md). */
   --ember: #ef5a17;
   --ember-2: #ff7a3d;
   /* Variante lisible de la braise pour le TEXTE sur fond clair :
      #ef5a17 ne donnait que 3,1:1, sous le minimum de 4,5:1. */
   --ember-text: #c2410c;
+  /* Rayon unique du site (DESIGN.md). */
+  --radius: 6px;
+  /* Tuiles de logos : blanc dans les deux thèmes, pour garder les
+     couleurs officielles des marques lisibles. */
+  --logo-tile: #ffffff;
   --ember-soft: #fce7db;
-  --cobalt: #2a52e0;
-  --cobalt-soft: #e8ecfc;
   color-scheme: light;
-}
-
-/* Dégradé métallique des grands titres (adapté par thème). */
-:root {
-  --hgrad-1: #565b64;
-  --hgrad-2: #15171b;
 }
 
 /* Mode sombre (DÉFAUT — DA dark-first) : base #0C0C0C, texte bleuté #D7E2EA. */
@@ -40,31 +37,7 @@
   --ember-2: #ff8a55;
   --ember-text: #ff8a55;
   --ember-soft: #2a1a12;
-  --cobalt: #6f8dff;
-  --cobalt-soft: #161c33;
-  --hgrad-1: #646973;
-  --hgrad-2: #bbccd7;
   color-scheme: dark;
-}
-
-/* Titre en dégradé métallique (DA motion). */
-.hero-grad {
-  background: linear-gradient(180deg, var(--hgrad-1) 0%, var(--hgrad-2) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-}
-
-/* Bouton contact signature : dégradé violet→magenta→orange, lueur interne,
-   liseré blanc décalé. */
-.cta-grad {
-  background: linear-gradient(123deg, #18011f 7%, #b600a8 37%, #7621b0 72%, #be4c00 100%);
-  box-shadow:
-    0px 4px 4px rgba(181, 1, 167, 0.25),
-    4px 4px 12px #7721b1 inset;
-  outline: 2px solid rgba(255, 255, 255, 0.92);
-  outline-offset: -3px;
 }
 
 @theme inline {
@@ -81,8 +54,6 @@
   --color-ember-2: var(--ember-2);
   --color-ember-soft: var(--ember-soft);
   --color-ember-text: var(--ember-text);
-  --color-cobalt: var(--cobalt);
-  --color-cobalt-soft: var(--cobalt-soft);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-display: var(--font-display);
@@ -288,57 +259,7 @@ html {
 }
 .glass :focus-visible, .pac-glass:focus-visible { outline-offset: 2px; }
 
-/* Verre liquide (CSS pur) : reflet de bord, saturation et lueur interne.
-   Remplace la bibliothèque liquid-glass-react, qui imposait sa propre mise
-   en page et faisait disparaître les tuiles de logos. */
-.glass-liquid {
-  position: relative;
-  backdrop-filter: blur(14px) saturate(160%);
-  -webkit-backdrop-filter: blur(14px) saturate(160%);
-  box-shadow:
-    inset 0 1px 0 color-mix(in srgb, var(--paper) 55%, transparent),
-    inset 0 -1px 0 color-mix(in srgb, var(--ink) 12%, transparent),
-    0 8px 32px color-mix(in srgb, var(--ink) 18%, transparent);
-}
-.glass-liquid::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background: linear-gradient(
-    135deg,
-    color-mix(in srgb, var(--paper) 22%, transparent) 0%,
-    transparent 38%,
-    transparent 62%,
-    color-mix(in srgb, var(--paper) 12%, transparent) 100%
-  );
-}
 
-/* Tuiles des logos : fond clair constant (les marques gardent leurs couleurs)
-   surmonté du même reflet de verre. */
-.glass-tile {
-  position: relative;
-  background: rgba(255, 255, 255, 0.95);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 1px 0 rgba(0, 0, 0, 0.06),
-    0 10px 28px color-mix(in srgb, var(--ink) 16%, transparent);
-  overflow: hidden;
-}
-.glass-tile::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.85) 0%,
-    rgba(255, 255, 255, 0) 42%,
-    rgba(255, 255, 255, 0) 60%,
-    rgba(255, 255, 255, 0.45) 100%
-  );
-}
 
 /* ============================================================
    SYSTÈME DE DESIGN — échelle unique.
@@ -403,3 +324,19 @@ html {
 /* Coins supérieurs des blocs pleine largeur (section inversée). */
 .r-bloc-top { border-top-left-radius: 2.75rem; border-top-right-radius: 2.75rem; }
 @media (min-width: 768px) { .r-bloc-top { border-top-left-radius: 3.5rem; border-top-right-radius: 3.5rem; } }
+
+/* ============================================================
+   FORMES (DESIGN.md) : un seul rayon, surfaces pleines.
+   ============================================================ */
+.r-ui { border-radius: var(--radius); }
+
+/* Tuile de logo : fond blanc, filet discret, aucun reflet. */
+.logo-tile {
+  background: var(--logo-tile);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+/* Bouton principal sur fond inversé (bloc contact, savoir-faire). */
+.on-ink .btn-primary { background: var(--paper); color: var(--ink); }
+.on-ink .btn-primary:hover { background: var(--ember); color: #fff; }

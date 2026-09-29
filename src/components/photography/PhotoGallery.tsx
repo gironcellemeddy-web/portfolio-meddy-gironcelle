@@ -42,7 +42,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
           <button
             key={p.src}
             onClick={() => setActive(i)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-line bg-surface shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lift focus:outline-none focus-visible:ring-2 focus-visible:ring-cobalt"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-line bg-surface shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lift focus:outline-none"
           >
             <Image
               src={p.src}

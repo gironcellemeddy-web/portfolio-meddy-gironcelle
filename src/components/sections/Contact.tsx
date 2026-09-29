@@ -7,16 +7,7 @@ export function Contact() {
   return (
     <section id="contact" className="anchor s-section relative mx-auto w-full max-w-6xl px-5">
       <Reveal>
-        <div className="relative overflow-hidden rounded-[var(--radius-xl2)] bg-ink px-6 py-16 text-paper shadow-lift sm:px-14 sm:py-24">
-          {/* Lueur d'ambiance */}
-          <div
-            className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full opacity-40 blur-3xl"
-            style={{ background: "radial-gradient(circle, var(--ember) 0%, transparent 70%)" }}
-          />
-          <div
-            className="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full opacity-30 blur-3xl"
-            style={{ background: "radial-gradient(circle, var(--cobalt) 0%, transparent 70%)" }}
-          />
+        <div className="on-ink r-ui relative overflow-hidden bg-ink px-6 py-16 text-paper sm:px-14 sm:py-24">
 
           <p className="eyebrow mb-5 text-paper/60">/ 05 — Contact</p>
           <h2 className="font-display max-w-2xl text-4xl font-bold leading-[1.02] tracking-tight sm:text-6xl">

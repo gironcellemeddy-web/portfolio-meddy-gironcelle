@@ -12,7 +12,7 @@ export function Work() {
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
         <Reveal delay={60}>
           <h2
-            className="hero-grad font-display max-w-2xl font-black uppercase leading-[0.95] tracking-tight t-h2"
+            className="font-display max-w-2xl font-black uppercase leading-[0.95] tracking-tight t-h2"
           >
             Toutes les réalisations
           </h2>

@@ -1,6 +1,5 @@
 import type { CSSProperties } from "react";
 import { ArrowDown } from "lucide-react";
-import { SpotlightName } from "@/components/interactive/SpotlightName";
 import { ContactButton } from "@/components/ui/ContactButton";
 // Effets WebGL du hero : chargés côté client, seulement si l'appareil les
 // supporte (voir useEffectsTier). Le hero reste complet sans eux.
@@ -19,14 +18,13 @@ export function Hero() {
     >
 
       {/* Nom géant, pleine largeur, sculpté par la lumière */}
-      <SpotlightName>
         <div className="relative -mx-5 overflow-hidden sm:-mx-8 md:-mx-10">
           <h1
             className="font-display line-mask w-full whitespace-nowrap text-center font-black uppercase leading-none tracking-tight t-display"
           >
             <span
               data-liquid-target
-              className="line-inner hero-grad"
+              className="line-inner"
               style={{ "--line-delay": "120ms" } as CSSProperties}
             >
               Meddy Gironcelle
@@ -34,7 +32,6 @@ export function Hero() {
           </h1>
           <LiquidNameEffect text="Meddy Gironcelle" />
         </div>
-      </SpotlightName>
 
       {/* Barre basse : accroche + contact */}
       <div className="flex flex-wrap items-end justify-between gap-6">

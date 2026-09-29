@@ -7,7 +7,7 @@ export default function NotFound() {
     <>
     <main className="flex min-h-svh flex-col items-center justify-center gap-6 px-5 text-center">
       <h1
-        className="hero-grad font-display font-black uppercase leading-none tracking-tight t-display"
+        className="font-display font-black uppercase leading-none tracking-tight t-display"
         aria-label="Erreur 404 — page introuvable"
       >
         404

@@ -141,17 +141,6 @@ export function IslandShowcase() {
       id="ile"
       className="anchor s-section relative overflow-hidden"
     >
-      {/* Fond océan permanent : la section reste habitée même si les tuiles
-          d'élévation ne répondent pas. */}
-      <div
-        aria-hidden
-        className="absolute inset-0"
-        style={{
-          background:
-            "radial-gradient(90% 70% at 50% 45%, color-mix(in srgb, var(--cobalt) 22%, transparent) 0%, transparent 70%)",
-        }}
-      />
-
       {/* Relief réel en toile de fond */}
       <div
         ref={mapHostRef}
@@ -172,7 +161,7 @@ export function IslandShowcase() {
         <div className="text-center">
           <p className="eyebrow mb-3">/ 04 — Photographie</p>
           <h2
-            className="hero-grad font-display font-black uppercase leading-[0.95] tracking-tight t-h2"
+            className="font-display font-black uppercase leading-[0.95] tracking-tight t-h2"
           >
             Mon île, mon regard
           </h2>
@@ -221,7 +210,6 @@ export function IslandShowcase() {
               </div>
             ))}
             {/* Teinte pour fondre l'image dans la DA */}
-            <div className="absolute inset-0 bg-gradient-to-t from-ink/45 via-transparent to-transparent" />
           </div>
 
           {/* Liseré côtier lumineux */}

@@ -22,7 +22,7 @@ export function About() {
       <Reveal>
         <p className="eyebrow mb-3 text-center">/ 03 — À propos</p>
         <h2
-          className="hero-grad font-display text-center font-black uppercase leading-none tracking-tight t-h1"
+          className="font-display text-center font-black uppercase leading-none tracking-tight t-h1"
         >
           À propos
         </h2>

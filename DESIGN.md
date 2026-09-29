@@ -30,11 +30,14 @@ a sa propre palette scopée.
 | Neutre : texte secondaire | `--muted` | `#98A1A9` (7,5:1) | `#6C6A63` (4,9:1) |
 | Neutre : texte discret | `--muted-2` | `#8A9199` (6,1:1) | `#6B6961` (5,0:1) |
 | Neutre : lignes | `--line` | `#232329` | `#E6E4DC` |
+| Fond des tuiles de logos | `--logo-tile` | `#FFFFFF` | `#FFFFFF` |
 
 Règles :
 - Un seul accent, la braise. Pas de bleu, pas de violet, pas de rose.
 - Aucun dégradé décoratif. La braise ne sert qu'aux liens au survol, au point
   du monogramme et au bouton principal au survol.
+- Les tuiles de logos restent blanches dans les deux thèmes : les logos des
+  organismes gardent leurs couleurs officielles.
 - Tout texte respecte 4,5:1 minimum sur son fond (3:1 pour les titres).
 
 ## Typographie
