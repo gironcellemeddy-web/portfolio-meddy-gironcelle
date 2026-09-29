@@ -5,6 +5,7 @@ import Image from "next/image";
 import { MotionConfig, AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { Photo } from "@/lib/photos";
+import { optimizedSrc, lightboxSrcSet } from "@/lib/imageSrc";
 
 // Galerie de photographies : masonry (formats natifs, aucun rognage). Clic sur
 // une image → agrandissement plein écran (lightbox, navigation clavier).
@@ -88,7 +89,9 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={photos[active].src}
+                src={optimizedSrc(photos[active].src, 1920)}
+                srcSet={lightboxSrcSet(photos[active].src)}
+                sizes="100vw"
                 alt={`Photographie ${active + 1} sur ${photos.length}, par Meddy Gironcelle`}
                 className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl"
               />

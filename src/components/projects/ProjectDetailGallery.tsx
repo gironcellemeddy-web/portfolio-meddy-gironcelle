@@ -6,6 +6,8 @@ import { useTranslations } from "next-intl";
 import { MotionConfig, AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { ProjectImage } from "@/lib/projects";
+import { optimizedSrc, lightboxSrcSet } from "@/lib/imageSrc";
+
 
 // Affiche toutes les images d'une réalisation en masonry : chaque cadre épouse
 // le format natif de l'image (aucun rognage). Un clic ouvre l'image en grand.
@@ -102,7 +104,7 @@ export function ProjectDetailGallery({
               className="relative flex max-h-[90vh] max-w-2xl flex-col"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={images[active].src} alt={`${title}, visuel ${active + 1} sur ${images.length}`} className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl" />
+              <img src={optimizedSrc(images[active].src, 1920)} srcSet={lightboxSrcSet(images[active].src)} sizes="100vw" alt={`${title}, visuel ${active + 1} sur ${images.length}`} className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl" />
               <p className="mt-2 text-center text-xs text-white/60">{active + 1} / {images.length}</p>
             </motion.div>
           </motion.div>

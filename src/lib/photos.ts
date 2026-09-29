@@ -4,7 +4,7 @@
 
 export type Photo = { src: string; width: number; height: number };
 
-// [largeur, hauteur] de chaque photo, dans l'ordre photo-01 … photo-36.
+// [largeur, hauteur] réelles de chaque photo, dans l'ordre photo-01 à photo-78.
 const DIMS: [number, number][] = [
   [2000, 1500], [2000, 1500], [2000, 1500], [2000, 1250], [1500, 2000],
   [1500, 2000], [1250, 2000], [1500, 2000], [2000, 1500], [2000, 1250],
@@ -24,7 +24,7 @@ const DIMS: [number, number][] = [
   [2000, 1554], [2000, 1500], [2000, 1500], [2000, 1500], [2000, 1500],
   // Série iPhone 17 Pro (72 → 78)
   [1500, 2000], [1500, 2000], [1499, 2000],
-  [1500, 2000], [1500, 2000], [1500, 2000], [2000, 1126],
+  [1500, 2000], [1500, 2000], [1500, 2000], [1126, 2000],
 ];
 
 export const photos: Photo[] = DIMS.map(([width, height], i) => ({
