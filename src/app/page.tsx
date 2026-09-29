@@ -3,7 +3,6 @@ import { Download } from "lucide-react";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
-import { Marquee } from "@/components/sections/Marquee";
 import { IslandShowcase } from "@/components/sections/IslandShowcase";
 import { About } from "@/components/sections/About";
 import { Services } from "@/components/sections/Services";
@@ -51,7 +50,6 @@ export default function Home() {
       <main className="flex-1 overflow-x-clip">
         <Hero />
         <TrustBar />
-        <Marquee />
         <Services />
         <Work />
         <About />

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
+import { MotionConfig, AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { Photo } from "@/lib/photos";
 
@@ -42,7 +42,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
           <button
             key={p.src}
             onClick={() => setActive(i)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-ui border border-line bg-surface shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lift focus:outline-none"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-ui border border-line bg-surface shadow-soft transition-all duration-500 hover:shadow-lift focus:outline-none"
           >
             <Image
               src={p.src}
@@ -50,13 +50,14 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
               width={p.width}
               height={p.height}
               sizes="(max-width: 640px) 50vw, (max-width: 768px) 50vw, 33vw"
-              className="h-auto w-full transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+              className="h-auto w-full"
             />
             <div className="absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/10" />
           </button>
         ))}
       </div>
 
+      <MotionConfig reducedMotion="user">
       <AnimatePresence>
         {active !== null && (
           <motion.div
@@ -98,6 +99,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
           </motion.div>
         )}
       </AnimatePresence>
+      </MotionConfig>
     </>
   );
 }

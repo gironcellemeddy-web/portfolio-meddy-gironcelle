@@ -5,18 +5,27 @@ import { LiquidMetal } from "@paper-design/shaders-react";
 import { useEffectsTier } from "@/hooks/useEffectsTier";
 
 /**
- * Transforme le nom du hero en métal liquide.
+ * Nom de l'accueil en métal liquide : la seule animation signature du site
+ * (DESIGN.md).
  *
- * Le titre HTML reste TOUJOURS dans la page (référencement, lecteurs d'écran,
- * affichage immédiat). Ce composant dessine le même texte sur un canvas hors
- * écran, s'en sert de masque pour le shader, et n'estompe le titre d'origine
- * qu'une fois l'effet réellement prêt. Si quoi que ce soit échoue, le titre
- * reste visible tel quel.
+ * Le titre HTML reste toujours dans la page (référencement, lecteurs d'écran,
+ * affichage immédiat). Le masque du shader est dessiné avec EXACTEMENT la
+ * typographie calculée du titre (taille, graisse, capitales, interlettrage),
+ * si bien que le passage du texte au métal ne change ni la forme ni la taille
+ * des lettres. Les deux se croisent en fondu. Si quoi que ce soit échoue, le
+ * titre reste visible tel quel.
  */
 
 type Mask = { url: string; width: number; height: number };
 
-function renderTextMask(text: string, width: number, height: number): Mask | null {
+function applyTransform(text: string, transform: string) {
+  if (transform === "uppercase") return text.toLocaleUpperCase("fr-FR");
+  if (transform === "lowercase") return text.toLocaleLowerCase("fr-FR");
+  return text;
+}
+
+function renderTextMask(source: HTMLElement, text: string, width: number, height: number): Mask | null {
+  const cs = getComputedStyle(source);
   const canvas = document.createElement("canvas");
   const dpr = Math.min(2, window.devicePixelRatio || 1);
   canvas.width = Math.max(1, Math.round(width * dpr));
@@ -24,31 +33,39 @@ function renderTextMask(text: string, width: number, height: number): Mask | nul
   const ctx = canvas.getContext("2d");
   if (!ctx) return null;
   ctx.scale(dpr, dpr);
-  ctx.clearRect(0, 0, width, height);
 
-  // Taille de police ajustée pour occuper ~96 % de la largeur disponible.
-  let size = height;
-  ctx.font = `900 ${size}px Kanit, sans-serif`;
-  const measured = ctx.measureText(text).width || 1;
-  size = Math.max(8, (size * (width * 0.96)) / measured);
-  ctx.font = `900 ${size}px Kanit, sans-serif`;
-  ctx.fillStyle = "#ffffff";
+  // Même police, même taille, même graisse, même interlettrage que le titre.
+  ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  if ("letterSpacing" in ctx && cs.letterSpacing !== "normal") {
+    (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = cs.letterSpacing;
+  }
+  ctx.fillStyle = "#fff"; // masque : blanc opaque, la couleur vient du shader
   ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  ctx.fillText(text, width / 2, height / 2);
+  ctx.textBaseline = "alphabetic";
+
+  const label = applyTransform(text, cs.textTransform);
+  const m = ctx.measureText(label);
+  // Centrage optique des glyphes dans la hauteur du titre.
+  const y = height / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
+  ctx.fillText(label, width / 2, y);
 
   return { url: canvas.toDataURL("image/png"), width, height };
+}
+
+function token(name: string, fallback: string) {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
 }
 
 export function LiquidName({ text }: { text: string }) {
   const tier = useEffectsTier();
   const hostRef = useRef<HTMLDivElement>(null);
   const [mask, setMask] = useState<Mask | null>(null);
-  const [dark, setDark] = useState(true);
+  const [tint, setTint] = useState("#d7e2ea");
+  const [shown, setShown] = useState(false);
 
-  // Palette suivant le thème du site.
+  // Teinte du métal : la couleur d'encre du thème en cours.
   useEffect(() => {
-    const read = () => setDark(document.documentElement.classList.contains("dark"));
+    const read = () => setTint(token("--ink", "#d7e2ea"));
     read();
     const mo = new MutationObserver(read);
     mo.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
@@ -62,16 +79,16 @@ export function LiquidName({ text }: { text: string }) {
 
     const build = async () => {
       try {
-        await document.fonts.load('900 100px "Kanit"');
         await document.fonts.ready;
       } catch {
         /* police indisponible : on dessine avec la police de repli */
       }
       const host = hostRef.current;
-      if (!host || cancelled) return;
+      const source = host?.parentElement?.querySelector<HTMLElement>("[data-liquid-target]");
+      if (!host || !source || cancelled) return;
       const r = host.getBoundingClientRect();
       if (r.width < 40 || r.height < 10) return;
-      const m = renderTextMask(text, Math.round(r.width), Math.round(r.height));
+      const m = renderTextMask(source, text, Math.round(r.width), Math.round(r.height));
       if (!cancelled && m) setMask(m);
     };
 
@@ -89,42 +106,49 @@ export function LiquidName({ text }: { text: string }) {
     };
   }, [text, tier]);
 
-  // Estompe le titre d'origine seulement quand l'effet est prêt.
+  // Fondu croisé : le titre s'efface pendant que le métal apparaît.
   useEffect(() => {
     const target = hostRef.current?.parentElement?.querySelector<HTMLElement>(
       "[data-liquid-target]",
     );
-    if (!target) return;
-    if (mask && tier !== "off") {
-      target.style.transition = "opacity 500ms ease-out";
-      target.style.opacity = "0";
-    } else {
-      target.style.opacity = "";
+    const active = !!mask && tier !== "off";
+    const id = window.setTimeout(() => setShown(active), 60);
+    if (target) {
+      target.style.transition = "opacity 700ms ease-out";
+      target.style.opacity = active ? "0" : "";
     }
     return () => {
-      target.style.opacity = "";
+      window.clearTimeout(id);
+      if (target) target.style.opacity = "";
     };
   }, [mask, tier]);
 
   return (
-    <div ref={hostRef} aria-hidden className="pointer-events-none absolute inset-0">
+    <div
+      ref={hostRef}
+      aria-hidden
+      className="pointer-events-none absolute inset-0"
+      style={{ opacity: shown ? 1 : 0, transition: "opacity 700ms ease-out" }}
+    >
       {mask && tier !== "off" && (
         <LiquidMetal
           image={mask.url}
           width={mask.width}
           height={mask.height}
           colorBack="#00000000"
-          colorTint={dark ? "#d7e2ea" : "#15171b"}
-          repetition={2}
-          distortion={0.03}
-          contour={0.28}
-          softness={0.22}
-          shiftRed={0.1}
-          shiftBlue={0.1}
-          speed={0.35}
-          angle={45}
+          colorTint={tint}
+          // Réglages adoucis : reflets larges et lents, arête lumineuse fine,
+          // légère irisation sur les bords, silhouette quasi immobile.
+          repetition={1.6}
+          softness={0.45}
+          distortion={0.015}
+          contour={0.15}
+          shiftRed={0.06}
+          shiftBlue={0.06}
+          angle={70}
+          speed={0.22}
           scale={1}
-          fit="contain"
+          fit="cover"
         />
       )}
     </div>

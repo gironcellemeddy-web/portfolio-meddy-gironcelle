@@ -1,6 +1,5 @@
 import { Download } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
-import { AnimatedText } from "@/components/ui/AnimatedText";
 
 const BIO =
   "Diplômé d'un Master 2 en Sciences de l'Information et de la Communication à l'Université de La Réunion, je conçois des lignes éditoriales, des contenus et des campagnes qui donnent de la voix aux marques. Rigoureux et animé par une forte curiosité, je m'engage dans chaque mission avec adaptabilité et sens du collectif.";
@@ -28,10 +27,9 @@ export function About() {
         </h2>
       </Reveal>
 
-      <AnimatedText
-        text={BIO}
-        className="max-w-[620px] text-center text-[clamp(1rem,2vw,1.3rem)] font-medium leading-relaxed text-ink"
-      />
+      <Reveal delay={40}>
+        <p className="t-body-l max-w-[620px] text-center font-medium text-ink">{BIO}</p>
+      </Reveal>
 
       <Reveal delay={80}>
         <div className="flex flex-wrap justify-center gap-2">

@@ -4,10 +4,9 @@ import { useLocale } from "next-intl";
 import { ArrowUpRight, Layers } from "lucide-react";
 import { projects, projectCover, projectTitle } from "@/lib/projects";
 import { Reveal } from "@/components/ui/Reveal";
-import { Tilt } from "@/components/interactive/Tilt";
 
-// Grille éditoriale premium : chaque réalisation est un LIEN vers son étude
-// dédiée (/realisations/<slug>). Masonry (formats natifs), survol immersif.
+// Grille des réalisations : chaque carte mène à la série complète
+// (/realisations/<slug>). Formats natifs, survol discret (DESIGN.md).
 export function ProjectsGallery() {
   const locale = useLocale();
 
@@ -17,10 +16,9 @@ export function ProjectsGallery() {
         const cover = projectCover(p);
         return (
           <Reveal key={p.slug} delay={(i % 2) * 90} className="break-inside-avoid">
-            <Tilt max={4}>
             <Link
               href={`/realisations/${p.slug}`}
-              className="group/card relative block overflow-hidden rounded-ui border border-line bg-surface shadow-soft transition-all duration-500 hover:border-ink/20 hover:shadow-lift"
+              className="group/card relative block overflow-hidden rounded-ui border border-line bg-surface shadow-soft transition-colors duration-200 hover:border-ink/40"
             >
               <div className="relative overflow-hidden">
                 <Image
@@ -29,10 +27,10 @@ export function ProjectsGallery() {
                   width={cover.width}
                   height={cover.height}
                   sizes="(max-width: 640px) 100vw, 50vw"
-                  className="h-auto w-full transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.05]"
+                  className="h-auto w-full"
                 />
                 {/* Voile qui apparaît au survol */}
-                <div className="absolute inset-0 bg-ink/45 opacity-0 transition-opacity duration-500 group-hover/card:opacity-100" />
+                <div className="absolute inset-0 bg-ink/45 opacity-0 transition-opacity duration-200 group-hover/card:opacity-100" />
                 {p.images.length > 1 && (
                   <span className="absolute right-3 top-3 flex items-center gap-1 rounded-ui glass px-3 py-1 text-[11px] font-semibold">
                     <Layers className="h-4 w-4" />
@@ -40,7 +38,7 @@ export function ProjectsGallery() {
                   </span>
                 )}
                 {/* Appel à l'action révélé */}
-                <span className="absolute bottom-3 left-3 flex translate-y-2 items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-semibold text-ink opacity-0 transition-all duration-500 group-hover/card:translate-y-0 group-hover/card:opacity-100">
+                <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-semibold text-ink opacity-0 transition-opacity duration-200 group-hover/card:opacity-100">
                   Voir plus
                   <ArrowUpRight className="h-4 w-4" />
                 </span>
@@ -58,7 +56,6 @@ export function ProjectsGallery() {
                 </span>
               </div>
             </Link>
-            </Tilt>
           </Reveal>
         );
       })}

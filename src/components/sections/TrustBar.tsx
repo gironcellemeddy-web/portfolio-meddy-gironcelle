@@ -37,7 +37,7 @@ export function TrustBar() {
           {LOGOS.map((l) => (
             <li
               key={l.src}
-              className="logo-tile flex h-16 w-32 items-center justify-center px-3 transition-transform duration-500 hover:-translate-y-0.5 sm:h-20 sm:w-40 sm:px-4"
+              className="logo-tile flex h-16 w-32 items-center justify-center px-3 duration-500 sm:h-20 sm:w-40 sm:px-4"
             >
               <span className="relative h-10 w-full sm:h-12">
                 <Image src={l.src} alt={l.alt} fill sizes="160px" className="object-contain" />

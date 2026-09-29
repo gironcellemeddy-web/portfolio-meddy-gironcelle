@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { AnimatePresence, motion } from "framer-motion";
+import { MotionConfig, AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { ProjectImage } from "@/lib/projects";
 
@@ -58,7 +58,7 @@ export function ProjectDetailGallery({
               width={im.width}
               height={im.height}
               sizes="(max-width: 640px) 100vw, 50vw"
-              className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
+              className="h-auto w-full duration-500"
             />
             {images.length > 1 && (
               <span className="absolute bottom-2 left-2 rounded-ui bg-black/50 px-2 py-0.5 text-[11px] font-semibold text-white backdrop-blur">
@@ -69,6 +69,7 @@ export function ProjectDetailGallery({
         ))}
       </div>
 
+      <MotionConfig reducedMotion="user">
       <AnimatePresence>
         {active !== null && (
           <motion.div
@@ -107,6 +108,7 @@ export function ProjectDetailGallery({
           </motion.div>
         )}
       </AnimatePresence>
+      </MotionConfig>
     </>
   );
 }

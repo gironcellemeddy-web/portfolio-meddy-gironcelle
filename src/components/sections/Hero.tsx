@@ -1,5 +1,4 @@
 import type { CSSProperties } from "react";
-import { ArrowDown } from "lucide-react";
 import { ContactButton } from "@/components/ui/ContactButton";
 // Effets WebGL du hero : chargés côté client, seulement si l'appareil les
 // supporte (voir useEffectsTier). Le hero reste complet sans eux.
@@ -46,14 +45,6 @@ export function Hero() {
         </div>
       </div>
 
-      <a
-        href="#travaux"
-        className="animate-fade-up mx-auto hidden items-center gap-2 text-xs uppercase tracking-[0.2em] text-muted-2 transition-colors hover:text-ink lg:inline-flex"
-        style={delay(700)}
-      >
-        <ArrowDown className="h-4 w-4 animate-bounce" />
-        Défiler
-      </a>
     </section>
   );
 }

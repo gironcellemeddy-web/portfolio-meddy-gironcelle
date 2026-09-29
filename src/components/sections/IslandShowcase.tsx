@@ -23,7 +23,6 @@ const SLIDE_MS = 4200;
 export function IslandShowcase() {
   const sectionRef = useRef<HTMLElement>(null);
   const mapHostRef = useRef<HTMLDivElement>(null);
-  const frameRef = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const [mapReady, setMapReady] = useState(false);
 
@@ -34,21 +33,6 @@ export function IslandShowcase() {
       SLIDE_MS,
     );
     return () => window.clearInterval(id);
-  }, []);
-
-  // Inclinaison 3D du cadre au passage de la souris.
-  useEffect(() => {
-    const el = frameRef.current;
-    if (!el) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const onMove = (e: MouseEvent) => {
-      const r = el.getBoundingClientRect();
-      const nx = (e.clientX - (r.left + r.width / 2)) / r.width;
-      const ny = (e.clientY - (r.top + r.height / 2)) / r.height;
-      el.style.transform = `perspective(1100px) rotateX(${(-ny * 9).toFixed(2)}deg) rotateY(${(nx * 12).toFixed(2)}deg)`;
-    };
-    window.addEventListener("mousemove", onMove, { passive: true });
-    return () => window.removeEventListener("mousemove", onMove);
   }, []);
 
   // Chargement différé de MapLibre (au moment où la section approche).
@@ -108,15 +92,8 @@ export function IslandShowcase() {
               source: "terrain-reunion",
               paint: { "hillshade-exaggeration": 0.65 },
             });
+            // Relief fixe : aucune rotation automatique (DESIGN.md).
             setMapReady(true);
-
-            // Rotation lente et continue autour de l'île.
-            let bearing = -22;
-            const spin = window.setInterval(() => {
-              bearing = (bearing + 0.6) % 360;
-              m.setBearing(bearing);
-            }, 90);
-            m.once("remove", () => window.clearInterval(spin));
           });
         } catch {
           /* Relief indisponible : la section reste belle sans lui. */
@@ -169,10 +146,9 @@ export function IslandShowcase() {
 
         {/* Cadre photo en forme d'île, incliné en 3D */}
         <div
-          ref={frameRef}
-          className="relative w-full max-w-[520px] transition-transform duration-500 ease-out"
+          className="relative w-full max-w-[520px]"
           // Ratio exact de l'île : aucune déformation du contour.
-          style={{ transform: "perspective(1100px)", aspectRatio: `${ISLAND_W} / ${ISLAND_H}` }}
+          style={{ aspectRatio: `${ISLAND_W} / ${ISLAND_H}` }}
         >
           {/* Photos masquées par la silhouette */}
           <div
@@ -198,7 +174,7 @@ export function IslandShowcase() {
                   fill
                   sizes="520px"
                   priority={i === 0}
-                  className={slot === 0 ? "kenburns object-cover" : "object-cover"}
+                  className="object-cover"
                 />
               </div>
             ))}
