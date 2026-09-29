@@ -17,6 +17,10 @@
   --ember-text: #c2410c;
   /* Rayon unique du site (DESIGN.md). */
   --radius: 6px;
+  /* Métal liquide : même argent neutre dans les deux thèmes ; sur fond clair,
+     il est assombri pour que ses reflets ne se confondent pas avec le papier. */
+  --metal-tint: #ffffff;
+  --metal-filter: brightness(0.42) contrast(1.15);
   /* Tuiles de logos : blanc dans les deux thèmes, pour garder les
      couleurs officielles des marques lisibles. */
   --logo-tile: #ffffff;
@@ -36,6 +40,8 @@
   --ember: #ff6a2b;
   --ember-2: #ff8a55;
   --ember-text: #ff8a55;
+  --metal-tint: #ffffff;
+  --metal-filter: none;
   --ember-soft: #2a1a12;
   color-scheme: dark;
 }

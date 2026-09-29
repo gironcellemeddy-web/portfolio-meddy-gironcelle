@@ -31,6 +31,7 @@ a sa propre palette scopée.
 | Neutre : texte discret | `--muted-2` | `#8A9199` (6,1:1) | `#6B6961` (5,0:1) |
 | Neutre : lignes | `--line` | `#232329` | `#E6E4DC` |
 | Fond des tuiles de logos | `--logo-tile` | `#FFFFFF` | `#FFFFFF` |
+| Teinte du métal liquide | `--metal-tint` | `#FFFFFF` (argent) | `#FFFFFF`, assombri par `--metal-filter` |
 
 Règles :
 - Un seul accent, la braise. Pas de bleu, pas de violet, pas de rose.

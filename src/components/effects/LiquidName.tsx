@@ -60,12 +60,12 @@ export function LiquidName({ text }: { text: string }) {
   const tier = useEffectsTier();
   const hostRef = useRef<HTMLDivElement>(null);
   const [mask, setMask] = useState<Mask | null>(null);
-  const [tint, setTint] = useState("#d7e2ea");
+  const [tint, setTint] = useState("#ffffff");
   const [shown, setShown] = useState(false);
 
-  // Teinte du métal : la couleur d'encre du thème en cours.
+  // Teinte du métal : jeton --metal-tint (argent en sombre, graphite en clair).
   useEffect(() => {
-    const read = () => setTint(token("--ink", "#d7e2ea"));
+    const read = () => setTint(token("--metal-tint", "#ffffff"));
     read();
     const mo = new MutationObserver(read);
     mo.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
@@ -128,7 +128,11 @@ export function LiquidName({ text }: { text: string }) {
       ref={hostRef}
       aria-hidden
       className="pointer-events-none absolute inset-0"
-      style={{ opacity: shown ? 1 : 0, transition: "opacity 700ms ease-out" }}
+      style={{
+        opacity: shown ? 1 : 0,
+        transition: "opacity 700ms ease-out",
+        filter: "var(--metal-filter)",
+      }}
     >
       {mask && tier !== "off" && (
         <LiquidMetal
@@ -137,16 +141,16 @@ export function LiquidName({ text }: { text: string }) {
           height={mask.height}
           colorBack="#00000000"
           colorTint={tint}
-          // Réglages adoucis : reflets larges et lents, arête lumineuse fine,
-          // légère irisation sur les bords, silhouette quasi immobile.
-          repetition={1.6}
-          softness={0.45}
-          distortion={0.015}
-          contour={0.15}
-          shiftRed={0.06}
-          shiftBlue={0.06}
-          angle={70}
-          speed={0.22}
+          // Métal brossé sobre : transitions très douces (pas de ligne
+          // d'horizon), aucune irisation colorée, reflets larges et lents.
+          repetition={1.2}
+          softness={0.85}
+          distortion={0}
+          contour={0.1}
+          shiftRed={0}
+          shiftBlue={0}
+          angle={90}
+          speed={0.18}
           scale={1}
           fit="cover"
         />
