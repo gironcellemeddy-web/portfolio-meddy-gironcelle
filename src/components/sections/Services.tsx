@@ -69,7 +69,7 @@ export function Services() {
                 </p>
                 <Link
                   href={s.href}
-                  className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-widest underline decoration-current/30 underline-offset-4 transition-opacity hover:opacity-70 sm:text-sm"
+                  className="mt-3 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-widest underline decoration-current/30 underline-offset-4 transition-opacity hover:opacity-70 sm:text-sm"
                 >
                   {s.proofLabel}
                   <ArrowUpRight className="h-3.5 w-3.5" />

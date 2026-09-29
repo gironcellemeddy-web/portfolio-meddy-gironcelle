@@ -38,7 +38,7 @@ export function About() {
           {CHIPS.map((c) => (
             <span
               key={c}
-              className="rounded-full border border-line bg-surface px-3.5 py-1.5 text-xs font-medium text-muted"
+              className="rounded-ui border border-line bg-surface px-4 py-2 text-xs font-medium text-muted"
             >
               {c}
             </span>

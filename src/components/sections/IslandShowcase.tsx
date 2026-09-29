@@ -174,13 +174,6 @@ export function IslandShowcase() {
           // Ratio exact de l'île : aucune déformation du contour.
           style={{ transform: "perspective(1100px)", aspectRatio: `${ISLAND_W} / ${ISLAND_H}` }}
         >
-          {/* Ombre portée sous l'île */}
-          <div
-            aria-hidden
-            className="absolute inset-10 rounded-[50%] bg-black/40 blur-2xl"
-            style={{ transform: "translateZ(-40px)" }}
-          />
-
           {/* Photos masquées par la silhouette */}
           <div
             className="absolute inset-0"
@@ -217,15 +210,14 @@ export function IslandShowcase() {
             <path
               d={ISLAND_PATH}
               fill="none"
-              stroke="var(--ember)"
+              stroke="var(--ink)"
               strokeOpacity="0.85"
               strokeWidth="1.6"
-              style={{ filter: "drop-shadow(0 0 6px var(--ember))" }}
             />
           </svg>
 
           {/* Compteur de défilement */}
-          <p className="font-display absolute -bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-ink/70 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-paper backdrop-blur">
+          <p className="font-display absolute -bottom-2 left-1/2 -translate-x-1/2 rounded-ui bg-ink/70 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-paper backdrop-blur">
             {index + 1} / {photos.length}
           </p>
         </div>

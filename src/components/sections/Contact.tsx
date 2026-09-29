@@ -34,7 +34,7 @@ export function Contact() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-paper/25 transition-colors hover:border-ember hover:text-ember-text"
+              className="flex h-10 w-10 items-center justify-center rounded-ui border border-paper/25 transition-colors hover:border-ember hover:text-ember-text"
             >
               <InstagramIcon className="h-4.5 w-4.5" />
             </a>
@@ -43,7 +43,7 @@ export function Contact() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-paper/25 transition-colors hover:border-ember hover:text-ember-text"
+              className="flex h-10 w-10 items-center justify-center rounded-ui border border-paper/25 transition-colors hover:border-ember hover:text-ember-text"
             >
               <LinkedinIcon className="h-4.5 w-4.5" />
             </a>

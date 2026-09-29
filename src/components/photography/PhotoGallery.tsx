@@ -42,7 +42,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
           <button
             key={p.src}
             onClick={() => setActive(i)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-line bg-surface shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lift focus:outline-none"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-ui border border-line bg-surface shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-lift focus:outline-none"
           >
             <Image
               src={p.src}
@@ -66,13 +66,13 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
             onClick={close}
             className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/90 p-4 backdrop-blur-sm"
           >
-            <button onClick={close} aria-label="Fermer" className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20">
+            <button onClick={close} aria-label="Fermer" className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
               <X className="h-5 w-5" />
             </button>
-            <button onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label="Précédent" className="absolute left-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20">
+            <button onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label="Précédent" className="absolute left-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
               <ChevronLeft className="h-6 w-6" />
             </button>
-            <button onClick={(e) => { e.stopPropagation(); go(1); }} aria-label="Suivant" className="absolute right-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20">
+            <button onClick={(e) => { e.stopPropagation(); go(1); }} aria-label="Suivant" className="absolute right-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
               <ChevronRight className="h-6 w-6" />
             </button>
 
@@ -89,7 +89,7 @@ export function PhotoGallery({ photos }: { photos: Photo[] }) {
               <img
                 src={photos[active].src}
                 alt={`Photographie ${active + 1} — Meddy Gironcelle`}
-                className="min-h-0 flex-1 rounded-lg object-contain shadow-2xl"
+                className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl"
               />
               <p className="mt-3 text-center text-xs tracking-wide text-white/60">
                 {active + 1} / {photos.length}

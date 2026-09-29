@@ -597,7 +597,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
       id="pac-cv-widget-container"
       ref={containerRef}
       data-theme={theme}
-      className="overflow-hidden rounded-[var(--radius-xl2)] border shadow-lift"
+      className="overflow-hidden rounded-ui border shadow-lift"
       style={{ borderColor: "var(--glass-border)" }}
     >
       {/* HUD */}
@@ -627,21 +627,21 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
             onClick={toggleMute}
             aria-label={muted ? "Activer le son" : "Couper le son"}
             aria-pressed={!muted}
-            className="pac-glass flex h-9 w-9 items-center justify-center rounded-full transition-opacity hover:opacity-75"
+            className="pac-glass flex h-9 w-9 items-center justify-center rounded-ui transition-opacity hover:opacity-75"
           >
             {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
           </button>
           <button
             onClick={themeToggle}
             aria-label={theme === "dark" ? "Passer en mode clair" : "Passer en mode sombre"}
-            className="pac-glass flex h-9 w-9 items-center justify-center rounded-full transition-opacity hover:opacity-75"
+            className="pac-glass flex h-9 w-9 items-center justify-center rounded-ui transition-opacity hover:opacity-75"
           >
             {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
           <button
             onClick={resetGame}
             aria-label="Recommencer la partie"
-            className="pac-glass flex h-9 w-9 items-center justify-center rounded-full transition-opacity hover:opacity-75"
+            className="pac-glass flex h-9 w-9 items-center justify-center rounded-ui transition-opacity hover:opacity-75"
           >
             <RotateCcw className="h-4 w-4" />
           </button>
@@ -693,7 +693,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
                   role="radio"
                   aria-checked={diff === k}
                   onClick={() => changeDiff(k)}
-                  className={`${pixelFont} rounded-full px-3 py-1.5 text-[8px] transition-opacity sm:text-[9px] ${
+                  className={`${pixelFont} rounded-ui px-3 py-1.5 text-[8px] transition-opacity sm:text-[9px] ${
                     diff === k ? "" : "pac-glass hover:opacity-75"
                   }`}
                   style={
@@ -709,7 +709,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
 
             <button
               onClick={() => setPhase("playing")}
-              className={`${pixelFont} pac-glass rounded-full px-4 py-2 text-[9px] transition-opacity hover:opacity-75 sm:text-[10px]`}
+              className={`${pixelFont} pac-glass rounded-ui px-4 py-2 text-[9px] transition-opacity hover:opacity-75 sm:text-[10px]`}
             >
               APPUIE POUR JOUER
             </button>
@@ -719,9 +719,9 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
         {/* Pop-up de collecte (diplôme / qualité / expérience) */}
         {phase === "popup" && popup && (
           <div className="absolute inset-0 flex items-center justify-center p-4" style={{ background: "var(--pac-dim)" }}>
-            <div className="pac-glass w-full max-w-sm rounded-2xl p-6 text-center">
+            <div className="pac-glass w-full max-w-sm rounded-ui p-6 text-center">
               <span
-                className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full"
+                className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-ui"
                 style={{ background: "var(--glass-bg)", border: "1px solid var(--glass-border)" }}
               >
                 {popup.kind === "diploma" && (
@@ -744,7 +744,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
               )}
               <button
                 onClick={closePopup}
-                className={`${pixelFont} mt-5 rounded-full px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
+                className={`${pixelFont} mt-5 rounded-ui px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
                 style={{ background: `var(${KIND_VAR[popup.kind]})`, color: "var(--pac-bg)" }}
               >
                 CONTINUER
@@ -756,7 +756,7 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
         {/* Fin de partie */}
         {(phase === "win" || phase === "gameover") && (
           <div className="absolute inset-0 flex items-center justify-center p-4" style={{ background: "var(--pac-dim)" }}>
-            <div className="pac-glass w-full max-w-sm rounded-2xl p-6 text-center">
+            <div className="pac-glass w-full max-w-sm rounded-ui p-6 text-center">
               <p className={`${pixelFont} text-xs sm:text-sm`} style={{ color: "var(--wall-glow-primary)" }}>
                 {phase === "win" ? "PARCOURS COMPLÉTÉ !" : "GAME OVER"}
               </p>
@@ -770,14 +770,14 @@ export function PacCV({ pixelFont }: { pixelFont: string }) {
                 <a
                   href="/cv-meddy-gironcelle.pdf"
                   download
-                  className={`${pixelFont} inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
+                  className={`${pixelFont} inline-flex items-center gap-2 rounded-ui px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
                   style={{ background: "var(--wall-glow-primary)", color: "var(--pac-bg)" }}
                 >
                   <Download className="h-3.5 w-3.5" /> LE CV COMPLET
                 </a>
                 <button
                   onClick={resetGame}
-                  className={`${pixelFont} pac-glass inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
+                  className={`${pixelFont} pac-glass inline-flex items-center gap-2 rounded-ui px-5 py-2.5 text-[9px] transition-opacity hover:opacity-85`}
                 >
                   <RotateCcw className="h-3.5 w-3.5" /> REJOUER
                 </button>
@@ -807,7 +807,7 @@ function PadBtn({ children, onPress, label }: { children: React.ReactNode; onPre
     <button
       aria-label={label}
       onPointerDown={(e) => { e.preventDefault(); onPress(); }}
-      className="pac-glass flex h-12 w-12 items-center justify-center rounded-xl active:scale-95"
+      className="pac-glass flex h-12 w-12 items-center justify-center rounded-ui active:scale-95"
       style={{ touchAction: "none" }}
     >
       {children}

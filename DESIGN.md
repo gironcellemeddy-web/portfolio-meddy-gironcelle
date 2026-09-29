@@ -68,8 +68,9 @@ l'intérieur du jeu Pac-CV, qui est un objet à part.
 - **Un seul rayon d'arrondi : 6 px** (`--radius`). Boutons, cartes, images,
   tuiles, champs, badges, boutons-icônes : tout utilise ce rayon. Plus aucune
   pilule, plus aucun cercle d'interface.
-- Grille d'espacement de **8 px**. Espacements autorisés : 8, 16, 24, 32, 48,
-  64, 96, 128 px. Sections : 96 px (mobile) et 128 px (ordinateur).
+- Espacements réguliers : multiples de **4 px** à l'intérieur des composants
+  (4, 8, 12, 16, 24), multiples de **8 px** entre les blocs (16, 24, 32, 48,
+  64). Sections : 96 px sur mobile, 128 px sur ordinateur.
 - Boutons : **un principal** (`.btn-primary`, fond encre, texte papier) et
   **un secondaire** (`.btn-secondary`, contour encre). Pas d'autre variante.
 

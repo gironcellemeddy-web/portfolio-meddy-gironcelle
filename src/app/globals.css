@@ -57,7 +57,8 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-display: var(--font-display);
-  --radius-xl2: 1.75rem;
+  --radius-xl2: var(--radius);
+  --radius-ui: var(--radius);
 }
 
 * {
@@ -249,13 +250,13 @@ html {
 .legal-prose table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
 .legal-prose th, .legal-prose td { border: 1px solid var(--line); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
 .legal-prose th { background: var(--surface); font-weight: 600; }
-.legal-prose .todo { background: color-mix(in srgb, var(--ember) 14%, transparent); border-radius: 4px; padding: 0 0.3rem; font-weight: 600; }
+.legal-prose .todo { background: color-mix(in srgb, var(--ember) 14%, transparent); border-radius: var(--radius); padding: 0 0.3rem; font-weight: 600; }
 
 /* Accessibilité : focus clavier visible sur tout élément interactif (WCAG 2.4.7). */
 :focus-visible {
   outline: 3px solid var(--ember);
   outline-offset: 3px;
-  border-radius: 4px;
+  border-radius: var(--radius);
 }
 .glass :focus-visible, .pac-glass:focus-visible { outline-offset: 2px; }
 
@@ -280,9 +281,9 @@ html {
 .t-numeral { font-size: clamp(2.8rem, 9vw, 120px); line-height: 0.85; letter-spacing: -0.04em; }
 
 /* Rayons : trois valeurs, plus aucune valeur intermédiaire. */
-.r-pill { border-radius: 999px; }
-.r-card { border-radius: 1.5rem; }
-.r-bloc { border-radius: 2.75rem; }
+.r-pill { border-radius: var(--radius); }
+.r-card { border-radius: var(--radius); }
+.r-bloc { border-radius: var(--radius); }
 
 /* Rythme vertical : deux respirations, l'une normale, l'autre ample. */
 .s-section { padding-top: 6rem; padding-bottom: 6rem; }
@@ -292,13 +293,13 @@ html {
   .s-section-lg { padding-top: 11rem; padding-bottom: 11rem; }
 }
 
-/* Boutons : trois variantes, et rien d'autre. */
+/* Boutons : un style principal, un style secondaire (DESIGN.md). */
 .btn {
   font-family: var(--font-display), sans-serif;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  border-radius: 999px;
+  border-radius: var(--radius);
   padding: 0.85rem 2rem;
   font-size: 0.78rem;
   font-weight: 500;
@@ -314,16 +315,17 @@ html {
 .btn-secondary { border: 2px solid var(--ink); color: var(--ink); }
 .btn-secondary:hover { background: var(--ink); color: var(--paper); }
 
-.btn-ghost { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
-.btn-ghost:hover { color: var(--ember-text); }
+
+/* Taille compacte (barre de navigation) : même style, dimensions réduites. */
+.btn-compact { padding: 0.55rem 1.1rem; font-size: 0.72rem; }
+@media (min-width: 640px) { .btn-compact { padding: 0.6rem 1.25rem; font-size: 0.74rem; } }
 
 /* Variantes sur fond inversé (section savoir-faire). */
 .on-ink .btn-secondary { border-color: var(--paper); color: var(--paper); }
 .on-ink .btn-secondary:hover { background: var(--paper); color: var(--ink); }
 
 /* Coins supérieurs des blocs pleine largeur (section inversée). */
-.r-bloc-top { border-top-left-radius: 2.75rem; border-top-right-radius: 2.75rem; }
-@media (min-width: 768px) { .r-bloc-top { border-top-left-radius: 3.5rem; border-top-right-radius: 3.5rem; } }
+.r-bloc-top { border-top-left-radius: var(--radius); border-top-right-radius: var(--radius); }
 
 /* ============================================================
    FORMES (DESIGN.md) : un seul rayon, surfaces pleines.

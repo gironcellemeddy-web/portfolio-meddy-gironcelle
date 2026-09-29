@@ -100,7 +100,7 @@ function MarqueeRow({
       {images.map((src, i) => (
         <div
           key={`${src}-${i}`}
-          className="relative h-[170px] w-[260px] shrink-0 overflow-hidden rounded-2xl border border-line md:h-[270px] md:w-[420px]"
+          className="relative h-[170px] w-[260px] shrink-0 overflow-hidden rounded-ui border border-line md:h-[270px] md:w-[420px]"
         >
           <Image
             src={src}

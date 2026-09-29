@@ -20,7 +20,7 @@ export function ProjectsGallery() {
             <Tilt max={4}>
             <Link
               href={`/realisations/${p.slug}`}
-              className="group/card relative block overflow-hidden rounded-[var(--radius-xl2)] border border-line bg-surface shadow-soft transition-all duration-500 hover:border-ink/20 hover:shadow-lift"
+              className="group/card relative block overflow-hidden rounded-ui border border-line bg-surface shadow-soft transition-all duration-500 hover:border-ink/20 hover:shadow-lift"
             >
               <div className="relative overflow-hidden">
                 <Image
@@ -34,13 +34,13 @@ export function ProjectsGallery() {
                 {/* Voile qui apparaît au survol */}
                 <div className="absolute inset-0 bg-ink/45 opacity-0 transition-opacity duration-500 group-hover/card:opacity-100" />
                 {p.images.length > 1 && (
-                  <span className="absolute right-3 top-3 flex items-center gap-1 rounded-full glass px-2.5 py-1 text-[11px] font-semibold">
+                  <span className="absolute right-3 top-3 flex items-center gap-1 rounded-ui glass px-3 py-1 text-[11px] font-semibold">
                     <Layers className="h-3 w-3" />
                     {p.images.length}
                   </span>
                 )}
                 {/* Appel à l'action révélé */}
-                <span className="absolute bottom-3 left-3 flex translate-y-2 items-center gap-1.5 rounded-full bg-surface px-3 py-1.5 text-xs font-semibold text-ink opacity-0 transition-all duration-500 group-hover/card:translate-y-0 group-hover/card:opacity-100">
+                <span className="absolute bottom-3 left-3 flex translate-y-2 items-center gap-2 rounded-ui bg-surface px-3 py-2 text-xs font-semibold text-ink opacity-0 transition-all duration-500 group-hover/card:translate-y-0 group-hover/card:opacity-100">
                   Voir plus
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </span>
@@ -53,7 +53,7 @@ export function ProjectsGallery() {
                     {projectTitle(p, locale)}
                   </p>
                 </div>
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line text-muted transition-colors group-hover/card:border-ember group-hover/card:bg-ember group-hover/card:text-white">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-ui border border-line text-muted transition-colors group-hover/card:border-ember group-hover/card:bg-ember group-hover/card:text-white">
                   <ArrowUpRight className="h-4 w-4" />
                 </span>
               </div>

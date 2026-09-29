@@ -50,7 +50,7 @@ export function ProjectDetailGallery({
           <button
             key={im.src}
             onClick={() => setActive(i)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-[var(--radius-xl2)] border border-line transition-colors hover:border-ink focus:outline-none"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-ui border border-line transition-colors hover:border-ink focus:outline-none"
           >
             <Image
               src={im.src}
@@ -61,7 +61,7 @@ export function ProjectDetailGallery({
               className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
             />
             {images.length > 1 && (
-              <span className="absolute bottom-2 left-2 rounded-full bg-black/50 px-2 py-0.5 text-[11px] font-semibold text-white backdrop-blur">
+              <span className="absolute bottom-2 left-2 rounded-ui bg-black/50 px-2 py-0.5 text-[11px] font-semibold text-white backdrop-blur">
                 {i + 1} / {images.length}
               </span>
             )}
@@ -78,15 +78,15 @@ export function ProjectDetailGallery({
             onClick={close}
             className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
           >
-            <button onClick={close} aria-label={t("close")} className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20">
+            <button onClick={close} aria-label={t("close")} className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
               <X className="h-5 w-5" />
             </button>
             {images.length > 1 && (
               <>
-                <button onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label={t("prev")} className="absolute left-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20">
+                <button onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label={t("prev")} className="absolute left-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
                   <ChevronLeft className="h-6 w-6" />
                 </button>
-                <button onClick={(e) => { e.stopPropagation(); go(1); }} aria-label={t("next")} className="absolute right-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20">
+                <button onClick={(e) => { e.stopPropagation(); go(1); }} aria-label={t("next")} className="absolute right-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-ui bg-white/10 text-white hover:bg-white/20">
                   <ChevronRight className="h-6 w-6" />
                 </button>
               </>
@@ -101,7 +101,7 @@ export function ProjectDetailGallery({
               className="relative flex max-h-[90vh] max-w-2xl flex-col"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={images[active].src} alt={`${title} — ${active + 1}`} className="min-h-0 flex-1 rounded-lg object-contain shadow-2xl" />
+              <img src={images[active].src} alt={`${title} — ${active + 1}`} className="min-h-0 flex-1 rounded-ui object-contain shadow-2xl" />
               <p className="mt-2 text-center text-xs text-white/60">{active + 1} / {images.length}</p>
             </motion.div>
           </motion.div>
